@@ -1,19 +1,19 @@
 {
   "version": "2.4",
-  "generado": "2026-12-14T15:10:11+00:00",
+  "generado": "2026-12-15T20:00:58+00:00",
   "fuente": "motor_manengis.py / GitHub Actions",
   "modo": "full",
   "variables_crudas": {
-    "precio_qqq": 647.82,
-    "precio_ndx": 26605.1465,
-    "vix": 22.51,
-    "rsi": 45.59,
-    "ema20": 655.25,
-    "ema50": 676.4,
-    "atr14": 15.41,
-    "roc5d": 0.57,
-    "vix3m": 23.65,
-    "vix_ts_ratio": 0.9518,
+    "precio_qqq": 632.29,
+    "precio_ndx": 25966.2383,
+    "vix": 24.48,
+    "rsi": 40.83,
+    "ema20": 651.68,
+    "ema50": 674.01,
+    "atr14": 15.3,
+    "roc5d": -2.68,
+    "vix3m": 25.12,
+    "vix_ts_ratio": 0.9745,
     "vix_ts_backwardation": false,
     "vix_ts_estado": "contango_normal",
     "cot_lev_net": null,
@@ -23,36 +23,36 @@
     "breadth_divergencia": true,
     "exposicion_sugerida_pct": 65,
     "exposicion_semaforo": "amarillo",
-    "dist_desde_max_pct": -14.72,
-    "fear_greed_score": 6.0,
+    "dist_desde_max_pct": -16.77,
+    "fear_greed_score": 5.0,
     "fear_greed_estado": "miedo_extremo",
-    "regimen_mercado": "tendencia_alcista",
+    "regimen_mercado": "lateral",
     "regimen_confianza": 100,
     "risk_score": 5.0,
     "fedfunds": 4.14,
-    "us2y": 4.78,
-    "us10y": 4.93,
-    "us30y": 5.3,
-    "spread_2_10": 0.15,
-    "spread_3m_10": 0.57,
+    "us2y": 4.74,
+    "us10y": 4.88,
+    "us30y": 5.26,
+    "spread_2_10": 0.14,
+    "spread_3m_10": 0.51,
     "curva_invertida": false
   },
   "tecnicos": {
-    "precio": 647.82,
-    "rsi14": 45.59,
-    "ema20": 655.25,
-    "ema50": 676.4,
-    "atr14": 15.41,
-    "roc5d": 0.57
+    "precio": 632.29,
+    "rsi14": 40.83,
+    "ema20": 651.68,
+    "ema50": 674.01,
+    "atr14": 15.3,
+    "roc5d": -2.68
   },
   "vix_term_structure": {
-    "vix": 22.51,
-    "vix3m": 23.65,
-    "ratio": 0.9518,
-    "spread": 1.14,
+    "vix": 24.48,
+    "vix3m": 25.12,
+    "ratio": 0.9745,
+    "spread": 0.64,
     "backwardation": false,
     "estado": "contango_normal",
-    "descripcion": "VIX (22.51) < VIX3M (23.65): contango_normal"
+    "descripcion": "VIX (24.48) < VIX3M (25.12): contango_normal"
   },
   "cot": {
     "error": "No disponible"
@@ -69,57 +69,57 @@
     "detalle": [
       {
         "ticker": "AAPL",
-        "precio": 338.8,
-        "ema20": 347.53,
-        "ema50": 346.12,
+        "precio": 329.83,
+        "ema20": 345.32,
+        "ema50": 345.32,
         "sobre_ema20": false,
         "sobre_ema50": false
       },
       {
         "ticker": "MSFT",
-        "precio": 439.825,
-        "ema20": 474.14,
-        "ema50": 494.54,
+        "precio": 425.53,
+        "ema20": 468.5,
+        "ema50": 491.07,
         "sobre_ema20": false,
         "sobre_ema50": false
       },
       {
         "ticker": "NVDA",
-        "precio": 127.54,
-        "ema20": 146.12,
-        "ema50": 172.0,
+        "precio": 120.4199,
+        "ema20": 143.34,
+        "ema50": 169.97,
         "sobre_ema20": false,
         "sobre_ema50": false
       },
       {
         "ticker": "GOOGL",
-        "precio": 273.53,
-        "ema20": 283.65,
-        "ema50": 299.65,
+        "precio": 264.1902,
+        "ema20": 281.19,
+        "ema50": 297.65,
         "sobre_ema20": false,
         "sobre_ema50": false
       },
       {
         "ticker": "AMZN",
-        "precio": 256.24,
-        "ema20": 256.25,
-        "ema50": 256.52,
+        "precio": 254.0,
+        "ema20": 255.77,
+        "ema50": 255.99,
         "sobre_ema20": false,
         "sobre_ema50": false
       },
       {
         "ticker": "META",
-        "precio": 686.73,
-        "ema20": 644.67,
-        "ema50": 656.11,
+        "precio": 666.75,
+        "ema20": 643.99,
+        "ema50": 654.6,
         "sobre_ema20": true,
         "sobre_ema50": true
       },
       {
         "ticker": "TSLA",
-        "precio": 365.19,
-        "ema20": 378.68,
-        "ema50": 380.55,
+        "precio": 367.46,
+        "ema20": 377.39,
+        "ema50": 380.26,
         "sobre_ema20": false,
         "sobre_ema50": false
       }
@@ -129,14 +129,14 @@
   },
   "ndx100_breadth": {
     "new_highs_52w": 0,
-    "new_lows_52w": 0,
-    "net_breadth_pct": 0.0,
+    "new_lows_52w": 4,
+    "net_breadth_pct": -4.0,
     "senal": "neutro",
     "score": 0.0,
     "fuente": "NDX100_radar"
   },
   "fear_greed": {
-    "score": 6.0,
+    "score": 5.0,
     "estado": "miedo_extremo",
     "rating": "Extreme Fear",
     "fuente": "alternative.me"
@@ -145,19 +145,19 @@
     "valor": 5.0,
     "estado": "Neutral / Vigilar",
     "factores": [
-      "VIX=22.51 zona alerta",
-      "Backwardation fuerte futuros VIX (-16.5%)",
+      "VIX=24.48 zona alerta",
+      "Backwardation fuerte futuros VIX (-23.2%)",
       "Breadth Mag7 debil vs precio"
     ]
   },
   "regimen": {
-    "regimen": "tendencia_alcista",
+    "regimen": "lateral",
     "confianza": 100,
     "senales": {
       "precio_sobre_ema20": false,
       "precio_sobre_ema50": false,
       "ema20_sobre_ema50": false,
-      "rsi": 45.59,
+      "rsi": 40.83,
       "breadth_pct_ema20": 14.3
     }
   },
@@ -167,18 +167,18 @@
     "semaforo": "amarillo",
     "estado": "Vigilar / reducir leve",
     "accion": "Mantener",
-    "dist_desde_max_pct": -14.72,
+    "dist_desde_max_pct": -16.77,
     "max_referencia": 759.66,
     "motivos": [
-      "VIX=22.51 zona alerta",
-      "Backwardation fuerte futuros VIX (-16.5%)",
+      "VIX=24.48 zona alerta",
+      "Backwardation fuerte futuros VIX (-23.2%)",
       "Breadth Mag7 debil vs precio"
     ],
-    "descripcion": "Exposicion 65%. Mantener. VIX=22.51 zona alerta, Backwardation fuerte futuros VIX (-16.5%), Breadth Mag7 debil vs precio",
+    "descripcion": "Exposicion 65%. Mantener. VIX=24.48 zona alerta, Backwardation fuerte futuros VIX (-23.2%), Breadth Mag7 debil vs precio",
     "barrida_estructural": {
       "nivel_barrida": 608.45,
-      "dist_barrida_pct": 6.47,
-      "zona_barrida": false,
+      "dist_barrida_pct": 3.92,
+      "zona_barrida": true,
       "sesiones_ventana": 90
     }
   },
@@ -189,35 +189,35 @@
       "pcr_sobre_media": false,
       "aceleracion_riesgo": false
     },
-    "descripcion": "Sin aceleracion. VIX +8.59% (3 dias)."
+    "descripcion": "Sin aceleracion. VIX -6.67% (3 dias)."
   },
   "fred": {
     "score": 1,
     "estado": "normal",
     "curva_invertida": false,
-    "curva_descripcion": "2Y=4.78% 10Y=4.93% 30Y=5.3% | Spread=0.15",
+    "curva_descripcion": "2Y=4.74% 10Y=4.88% 30Y=5.26% | Spread=0.14",
     "fedfunds": {
       "valor": 4.14,
-      "anterior": 3.89,
-      "fecha": "2026-12-14"
+      "anterior": 4.14,
+      "fecha": "2026-12-15"
     },
     "us2y": {
-      "valor": 4.78,
+      "valor": 4.74,
       "anterior": 4.78
     },
     "us10y": {
-      "valor": 4.93,
-      "anterior": 4.92
+      "valor": 4.88,
+      "anterior": 4.93
     },
     "us30y": {
-      "valor": 5.3,
-      "anterior": 5.31
+      "valor": 5.26,
+      "anterior": 5.3
     },
     "spread_2_10": {
-      "valor": 0.15
+      "valor": 0.14
     },
     "spread_3m_10": {
-      "valor": 0.57
+      "valor": 0.51
     },
     "cpi_yoy": {
       "valor": 337.196
@@ -249,17 +249,17 @@
       },
       {
         "ind": "Curva 10Y-2Y",
-        "val": "+0.15%",
+        "val": "+0.14%",
         "tend": "estable",
         "senal": "alcista",
         "desc": "Normal"
       },
       {
         "ind": "US 10Y",
-        "val": "4.93%",
+        "val": "4.88%",
         "tend": "bajando",
         "senal": "neutro",
-        "desc": "2Y:4.78% 30Y:5.3%"
+        "desc": "2Y:4.74% 30Y:5.26%"
       },
       {
         "ind": "NFCI",
@@ -270,28 +270,28 @@
       }
     ],
     "estadoCurva": {
-      "t10y2y": 0.15,
-      "t10y3m": 0.57,
+      "t10y2y": 0.14,
+      "t10y3m": 0.51,
       "senalRecesion": "baja",
       "descripcion": "Curva normal"
     }
   },
   "similitud_historica": {
     "version": "1.0",
-    "generado": "2026-12-14T15:06:13.685778",
-    "fecha_referencia": "2026-12-13",
+    "generado": "2026-12-15T19:56:44.355653",
+    "fecha_referencia": "2026-12-14",
     "n_vecinos": 50,
-    "n_dias_historico": 3325,
+    "n_dias_historico": 3326,
     "ventana_historico": "2014-hoy",
     "fiable": true,
-    "mejor_similitud": 0.8879,
-    "escenario_tipo": "consolidacion",
-    "escenario_desc": "50 análogos. 62% positivo. Consolidación con sesgo alcista.",
-    "interpretacion": "50 análogos históricos — NDX +0.7% medio a 5d (62% positivo, mediana +0.7%). Rango P10/P90: [-2.7%, +4.0%].",
+    "mejor_similitud": 0.8436,
+    "escenario_tipo": "neutro",
+    "escenario_desc": "50 análogos. Sin sesgo claro en histórico.",
+    "interpretacion": "50 análogos históricos — NDX +0.1% medio a 5d (52% positivo, mediana +0.1%). Rango P10/P90: [-3.3%, +3.8%].",
     "config": {
       "k_vecinos": 50,
       "horizonte_max_dias": 22,
-      "n_dias_base": 3325,
+      "n_dias_base": 3326,
       "similitud_minima_fiable": 0.75,
       "pesos": {
         "spread_vix_pct": 2.0,
@@ -313,76 +313,76 @@
     "retornos": {
       "2d": {
         "n": 50,
-        "media": 0.16,
-        "mediana": 0.09,
-        "p10": -1.43,
-        "p25": -0.74,
-        "p75": 1.17,
-        "p90": 1.84,
-        "pct_positivo": 56.0,
-        "pct_negativo": 34.0,
+        "media": 0.02,
+        "mediana": 0.0,
+        "p10": -2.04,
+        "p25": -0.76,
+        "p75": 1.03,
+        "p90": 1.56,
+        "pct_positivo": 48.0,
+        "pct_negativo": 40.0,
         "max": 3.91,
         "min": -3.36
       },
       "5d": {
         "n": 50,
-        "media": 0.65,
-        "mediana": 0.7,
-        "p10": -2.74,
-        "p25": -0.49,
-        "p75": 1.97,
-        "p90": 3.95,
-        "pct_positivo": 62.0,
-        "pct_negativo": 38.0,
+        "media": 0.15,
+        "mediana": 0.07,
+        "p10": -3.32,
+        "p25": -2.2,
+        "p75": 1.48,
+        "p90": 3.8,
+        "pct_positivo": 52.0,
+        "pct_negativo": 48.0,
         "max": 5.87,
         "min": -4.13
       },
       "10d": {
         "n": 50,
-        "media": 1.08,
-        "mediana": 0.99,
-        "p10": -2.3,
-        "p25": -0.92,
-        "p75": 2.99,
-        "p90": 5.56,
-        "pct_positivo": 64.0,
-        "pct_negativo": 34.0,
-        "max": 7.04,
-        "min": -4.93
+        "media": 0.7,
+        "mediana": 0.63,
+        "p10": -3.26,
+        "p25": -1.94,
+        "p75": 2.97,
+        "p90": 5.71,
+        "pct_positivo": 58.0,
+        "pct_negativo": 42.0,
+        "max": 7.13,
+        "min": -7.33
       },
       "20d": {
         "n": 50,
-        "media": 2.66,
-        "mediana": 3.55,
-        "p10": -1.08,
-        "p25": 0.8,
-        "p75": 4.69,
-        "p90": 5.42,
-        "pct_positivo": 80.0,
-        "pct_negativo": 20.0,
-        "max": 8.24,
-        "min": -5.2
+        "media": 1.83,
+        "mediana": 2.0,
+        "p10": -5.2,
+        "p25": -0.83,
+        "p75": 4.73,
+        "p90": 7.06,
+        "pct_positivo": 64.0,
+        "pct_negativo": 36.0,
+        "max": 10.38,
+        "min": -8.53
       }
     },
     "distribucion": {
       "ruido": {
-        "porcentaje": 36.0,
-        "n": 18,
+        "porcentaje": 40.0,
+        "n": 20,
         "descripcion": "Sin caída (<3%)"
       },
       "leve": {
-        "porcentaje": 46.0,
-        "n": 23,
+        "porcentaje": 30.0,
+        "n": 15,
         "descripcion": "Leve (3-5%)"
       },
       "moderada": {
-        "porcentaje": 18.0,
-        "n": 9,
+        "porcentaje": 28.0,
+        "n": 14,
         "descripcion": "Moderada (5-10%)"
       },
       "fuerte": {
-        "porcentaje": 0.0,
-        "n": 0,
+        "porcentaje": 2.0,
+        "n": 1,
         "descripcion": "Fuerte (10-20%)"
       },
       "crash": {
@@ -393,18 +393,18 @@
     },
     "vecinos_top10": [
       {
-        "fecha": "2026-11-09",
-        "similitud": 0.8879,
+        "fecha": "2026-11-16",
+        "similitud": 0.8436,
         "ret_2d": 0.0,
-        "ret_5d": 4.29,
-        "ret_10d": 4.77,
-        "ret_20d": 3.32,
-        "caida_max_20d": 3.32,
-        "categoria": "leve"
+        "ret_5d": 0.07,
+        "ret_10d": 0.92,
+        "ret_20d": -0.27,
+        "caida_max_20d": -0.27,
+        "categoria": "ruido"
       },
       {
         "fecha": "2026-11-15",
-        "similitud": 0.881,
+        "similitud": 0.8368,
         "ret_2d": 1.19,
         "ret_5d": 0.52,
         "ret_10d": 2.29,
@@ -414,7 +414,7 @@
       },
       {
         "fecha": "2026-11-14",
-        "similitud": 0.8466,
+        "similitud": 0.8344,
         "ret_2d": 0.8,
         "ret_5d": 0.45,
         "ret_10d": 1.89,
@@ -423,38 +423,28 @@
         "categoria": "ruido"
       },
       {
-        "fecha": "2026-11-04",
-        "similitud": 0.8272,
-        "ret_2d": -1.3,
-        "ret_5d": 0.52,
-        "ret_10d": 4.83,
+        "fecha": "2026-11-03",
+        "similitud": 0.8281,
+        "ret_2d": -0.32,
+        "ret_5d": -0.08,
+        "ret_10d": 5.71,
         "ret_20d": 6.82,
         "caida_max_20d": 6.82,
         "categoria": "moderada"
       },
       {
-        "fecha": "2026-11-13",
-        "similitud": 0.8179,
-        "ret_2d": -1.21,
-        "ret_5d": -0.04,
-        "ret_10d": 1.05,
-        "ret_20d": -2.39,
-        "caida_max_20d": -2.39,
-        "categoria": "ruido"
-      },
-      {
-        "fecha": "2026-10-19",
-        "similitud": 0.8164,
-        "ret_2d": 0.0,
-        "ret_5d": -2.68,
-        "ret_10d": -2.25,
-        "ret_20d": -5.2,
-        "caida_max_20d": -5.2,
-        "categoria": "moderada"
+        "fecha": "2026-11-08",
+        "similitud": 0.8002,
+        "ret_2d": 0.6,
+        "ret_5d": 5.79,
+        "ret_10d": 5.75,
+        "ret_20d": 4.7,
+        "caida_max_20d": 4.7,
+        "categoria": "leve"
       },
       {
         "fecha": "2015-07-10",
-        "similitud": 0.8155,
+        "similitud": 0.7984,
         "ret_2d": -0.2,
         "ret_5d": 0.75,
         "ret_10d": -0.82,
@@ -463,50 +453,49 @@
         "categoria": "ruido"
       },
       {
-        "fecha": "2015-07-07",
-        "similitud": 0.8149,
-        "ret_2d": 1.19,
-        "ret_5d": 1.13,
-        "ret_10d": 1.24,
-        "ret_20d": 0.72,
-        "caida_max_20d": 0.72,
-        "categoria": "ruido"
-      },
-      {
-        "fecha": "2026-10-20",
-        "similitud": 0.8019,
-        "ret_2d": -0.8,
-        "ret_5d": -4.13,
-        "ret_10d": -2.77,
-        "ret_20d": -5.2,
-        "caida_max_20d": -5.2,
+        "fecha": "2015-06-08",
+        "similitud": 0.79,
+        "ret_2d": 2.38,
+        "ret_5d": -0.14,
+        "ret_10d": 1.39,
+        "ret_20d": 5.13,
+        "caida_max_20d": 5.13,
         "categoria": "moderada"
       },
       {
-        "fecha": "2022-04-13",
-        "similitud": 0.8017,
-        "ret_2d": 0.19,
-        "ret_5d": -2.3,
-        "ret_10d": -1.33,
-        "ret_20d": -0.36,
-        "caida_max_20d": -0.36,
+        "fecha": "2026-10-26",
+        "similitud": 0.7887,
+        "ret_2d": 0.0,
+        "ret_5d": 1.42,
+        "ret_10d": -1.94,
+        "ret_20d": 2.73,
+        "caida_max_20d": 2.73,
         "categoria": "ruido"
+      },
+      {
+        "fecha": "2016-06-28",
+        "similitud": 0.7849,
+        "ret_2d": 1.33,
+        "ret_5d": 5.87,
+        "ret_10d": 5.91,
+        "ret_20d": 8.24,
+        "caida_max_20d": 8.24,
+        "categoria": "moderada"
+      },
+      {
+        "fecha": "2026-11-01",
+        "similitud": 0.7837,
+        "ret_2d": -1.15,
+        "ret_5d": -2.43,
+        "ret_10d": -0.63,
+        "ret_20d": 4.53,
+        "caida_max_20d": 4.53,
+        "categoria": "leve"
       }
     ],
     "fuente": "radar.knn_predictor"
   },
   "historico_30d": [
-    {
-      "fecha": "2026-11-09",
-      "risk_score": 5.5,
-      "fear_greed_score": 29.0,
-      "regimen_mercado": "distribucion",
-      "exposicion_semaforo": "naranja",
-      "exposicion_pct": 45,
-      "precio_qqq": 656.1,
-      "vix": 25.64,
-      "score_avg": -1.617
-    },
     {
       "fecha": "2026-11-10",
       "risk_score": 3.0,
@@ -759,6 +748,17 @@
       "precio_qqq": 647.82,
       "vix": 22.51,
       "score_avg": -0.683
+    },
+    {
+      "fecha": "2026-12-15",
+      "risk_score": 5.0,
+      "fear_greed_score": 5.0,
+      "regimen_mercado": "lateral",
+      "exposicion_semaforo": "amarillo",
+      "exposicion_pct": 65,
+      "precio_qqq": 632.29,
+      "vix": 24.48,
+      "score_avg": -0.683
     }
   ],
   "sentimiento": {
@@ -771,7 +771,7 @@
     "tickers_72h": []
   },
   "derivados": {
-    "precio_qqq": 647.82
+    "precio_qqq": 632.29
   },
   "skew": {},
   "barrida_estructural": {
