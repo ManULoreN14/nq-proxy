@@ -1,156 +1,156 @@
 {
   "version": "8.0-unificado",
-  "ts": "2026-12-22T07:17:31.327476",
+  "ts": "2026-12-24T07:00:36.397586",
   "precio": {
-    "ndx": 27897.9199,
-    "qqq": 677.99,
-    "spy": 731.48,
-    "vix": 17.0,
-    "vxn": 22.7,
-    "dxy": 106.16,
-    "tnx": 5.01,
-    "tlt": 79.98,
-    "gld": 331.29,
-    "oro": 3635.8999
+    "ndx": 27865.0391,
+    "qqq": 677.26,
+    "spy": 734.44,
+    "vix": 15.68,
+    "vxn": 21.07,
+    "dxy": 106.37,
+    "tnx": 5.028,
+    "tlt": 79.89,
+    "gld": 331.31,
+    "oro": 3618.6001
   },
   "tecnicos": {
     "label": "NDX",
     "d": {
-      "precio": 27897.9199,
-      "rsi14": 56.3411,
-      "rsi5": 74.8933,
+      "precio": 27865.0391,
+      "rsi14": 55.6151,
+      "rsi5": 68.212,
       "macd": {
-        "line": -151.3111,
-        "signal": -380.7832,
-        "hist": 229.4721
+        "line": -20.279,
+        "signal": -262.7174,
+        "hist": 242.4384
       },
       "stoch": {
-        "k": 93.92,
-        "d": 92.16
+        "k": 92.5,
+        "d": 88.12
       },
       "bb": {
-        "upper": 28101.8549,
-        "mid": 26777.5713,
-        "lower": 25453.2877,
-        "width": 9.89,
-        "pct": 92.3
+        "upper": 28310.5998,
+        "mid": 26899.2228,
+        "lower": 25487.8457,
+        "width": 10.49,
+        "pct": 84.22
       },
-      "ema8": 27059.476,
-      "ema13": 26933.9526,
-      "ema21": 26992.5382,
-      "ema50": 27643.783,
-      "ema100": 28119.4062,
-      "ema200": 27721.7074,
-      "sma20": 26777.5713,
-      "sma50": 27901.6385,
-      "sma200": 28032.0457,
-      "atr14": 620.2486,
-      "obv": 1855526954823.0,
-      "roc5": 7.5,
-      "roc10": 5.458,
-      "roc20": 11.462,
-      "volRatio5": 1.114
+      "ema8": 27319.5144,
+      "ema13": 27139.7373,
+      "ema21": 27116.131,
+      "ema50": 27648.1071,
+      "ema100": 28102.8951,
+      "ema200": 27721.2279,
+      "sma20": 26899.2228,
+      "sma50": 27777.3253,
+      "sma200": 28060.5823,
+      "atr14": 639.1942,
+      "obv": 1854839504823.0,
+      "roc5": 6.142,
+      "roc10": 3.771,
+      "roc20": 6.298,
+      "volRatio5": 1.051
     },
     "w": {
-      "rsi14": 49.3684,
+      "rsi14": 49.2202,
       "macd": {
-        "line": -333.5139,
-        "signal": -90.3831,
-        "hist": -243.1307
+        "line": -336.1369,
+        "signal": -90.9077,
+        "hist": -245.2291
       },
       "stoch": {
-        "k": 46.31,
-        "d": 37.75
+        "k": 45.8,
+        "d": 37.58
       },
       "bb": {
-        "upper": 31802.0038,
-        "mid": 28589.8176,
-        "lower": 25377.6314,
-        "width": 22.47,
-        "pct": 39.23
+        "upper": 31801.8841,
+        "mid": 28588.1735,
+        "lower": 25374.463,
+        "width": 22.48,
+        "pct": 38.75
       },
-      "ema13": 27757.5313,
-      "ema26": 28035.8931,
-      "ema52": 27372.5233,
-      "roc4": 4.383,
-      "roc8": -1.715
+      "ema13": 27752.8341,
+      "ema26": 28033.4575,
+      "ema52": 27371.2825,
+      "roc4": 4.26,
+      "roc8": -1.831
     },
     "m": {
-      "rsi14": 59.7055,
-      "ema5": 28177.2465,
-      "ema10": 27828.3733,
-      "ema20": 26201.5535,
-      "roc3": -8.256
+      "rsi14": 59.6217,
+      "ema5": 28166.2862,
+      "ema10": 27822.3949,
+      "ema20": 26198.422,
+      "roc3": -8.364
     }
   },
   "tecnicosQQQ": {
     "label": "QQQ",
     "d": {
-      "precio": 677.99,
-      "rsi14": 56.0515,
-      "rsi5": 74.399,
+      "precio": 677.26,
+      "rsi14": 55.3804,
+      "rsi5": 67.8757,
       "macd": {
-        "line": -3.6576,
-        "signal": -9.1894,
-        "hist": 5.5318
+        "line": -0.6012,
+        "signal": -6.3726,
+        "hist": 5.7714
       },
       "stoch": {
-        "k": 93.47,
-        "d": 92.28
+        "k": 92.15,
+        "d": 87.72
       },
       "bb": {
-        "upper": 683.8884,
-        "mid": 651.817,
-        "lower": 619.7456,
-        "width": 9.84,
-        "pct": 90.8
+        "upper": 688.6547,
+        "mid": 654.683,
+        "lower": 620.7113,
+        "width": 10.38,
+        "pct": 83.23
       },
-      "ema8": 658.589,
-      "ema13": 655.5686,
-      "ema21": 656.9782,
-      "ema50": 672.8387,
-      "ema100": 684.5052,
-      "ema200": 674.7448,
-      "sma20": 651.817,
-      "sma50": 678.9052,
-      "sma200": 682.752,
-      "atr14": 15.2593,
-      "obv": 8405945675.0,
-      "roc5": 7.311,
-      "roc10": 5.252,
-      "roc20": 11.429,
-      "volRatio5": 1.021
+      "ema8": 664.5704,
+      "ema13": 660.3353,
+      "ema21": 659.8313,
+      "ema50": 672.8746,
+      "ema100": 684.0644,
+      "ema200": 674.7151,
+      "sma20": 654.683,
+      "sma50": 675.8572,
+      "sma200": 683.3692,
+      "atr14": 15.6828,
+      "obv": 8398257175.0,
+      "roc5": 5.997,
+      "roc10": 3.606,
+      "roc20": 6.137,
+      "volRatio5": 0.999
     },
     "w": {
-      "rsi14": 49.2288,
+      "rsi14": 49.0976,
       "macd": {
-        "line": -8.0447,
-        "signal": -2.1132,
-        "hist": -5.9315
+        "line": -8.1029,
+        "signal": -2.1249,
+        "hist": -5.978
       },
       "stoch": {
-        "k": 45.81,
-        "d": 37.83
+        "k": 45.35,
+        "d": 37.68
       },
       "bb": {
-        "upper": 773.8264,
-        "mid": 695.6285,
-        "lower": 617.4306,
-        "width": 22.48,
-        "pct": 38.72
+        "upper": 773.8253,
+        "mid": 695.592,
+        "lower": 617.3588,
+        "width": 22.49,
+        "pct": 38.28
       },
-      "ema13": 675.3617,
-      "ema26": 682.0677,
-      "ema52": 665.6261,
-      "roc4": 4.148,
-      "roc8": -1.81
+      "ema13": 675.2574,
+      "ema26": 682.0136,
+      "ema52": 665.5985,
+      "roc4": 4.035,
+      "roc8": -1.916
     },
     "m": {
-      "rsi14": 59.8084,
-      "ema5": 685.1799,
-      "ema10": 676.6481,
-      "ema20": 636.4972,
-      "roc3": -8.351
+      "rsi14": 59.732,
+      "ema5": 684.9365,
+      "ema10": 676.5153,
+      "ema20": 636.4276,
+      "roc3": -8.45
     }
   },
   "vixTS": {
@@ -169,7 +169,7 @@
       "precio": 21.925,
       "last": null,
       "settlement": 21.925,
-      "dte": 29,
+      "dte": 27,
       "is_weekly": false,
       "using_settlement": true
     },
@@ -180,7 +180,7 @@
       "precio": 22.225,
       "last": null,
       "settlement": 22.225,
-      "dte": 57,
+      "dte": 55,
       "is_weekly": false,
       "using_settlement": true
     },
@@ -193,7 +193,7 @@
         "precio": 21.925,
         "last": null,
         "settlement": 21.925,
-        "dte": 29,
+        "dte": 27,
         "is_weekly": false,
         "using_settlement": true
       },
@@ -204,7 +204,7 @@
         "precio": 22.225,
         "last": null,
         "settlement": 22.225,
-        "dte": 57,
+        "dte": 55,
         "is_weekly": false,
         "using_settlement": true
       },
@@ -215,7 +215,7 @@
         "precio": 22.3975,
         "last": null,
         "settlement": 22.3975,
-        "dte": 85,
+        "dte": 83,
         "is_weekly": false,
         "using_settlement": true
       }
@@ -263,22 +263,22 @@
           "acierto_10d": 63.8
         },
         "contango_elevado": {
-          "n": 2041,
+          "n": 2042,
           "ret_2d_medio": 0.12,
           "ret_5d_medio": 0.32,
           "ret_10d_medio": 0.53,
-          "acierto_2d": 58.3,
+          "acierto_2d": 58.2,
           "acierto_5d": 60.5,
           "acierto_10d": 62.1
         },
         "contango_extremo": {
-          "n": 827,
-          "ret_2d_medio": 0.07,
+          "n": 828,
+          "ret_2d_medio": 0.06,
           "ret_5d_medio": 0.11,
           "ret_10d_medio": 0.34,
           "acierto_2d": 58.6,
-          "acierto_5d": 58.3,
-          "acierto_10d": 60.7
+          "acierto_5d": 58.2,
+          "acierto_10d": 60.6
         }
       },
       "stats_2d": {
@@ -409,9 +409,9 @@
           "acierto_2d": 61.4
         }
       },
-      "desc": "Régimen 'contango_elevado' — 2041 casos: NDX +0.32% medio a 5d (60% positivo)",
+      "desc": "Régimen 'contango_elevado' — 2042 casos: NDX +0.32% medio a 5d (60% positivo)",
       "desc_2d": "Con VVIX normal (97): 704 casos → NDX +0.52% a 5d (64% positivo)",
-      "n_hoy": 2041,
+      "n_hoy": 2042,
       "ret_5d_medio": 0.32,
       "acierto_5d": 60.5,
       "clave_2d_activa": "contango_elevado+normal"
@@ -446,11 +446,11 @@
     },
     "bb": {
       "señal": "neutro",
-      "pct": 92.3,
-      "width": 9.89
+      "pct": 84.22,
+      "width": 10.49
     },
     "diasConsec": {
-      "dias": 4,
+      "dias": 1,
       "dir": "subiendo",
       "señal": "normal"
     },
@@ -459,73 +459,63 @@
   "flows": {
     "qqq": {
       "name": "QQQ",
-      "retorno5d": 7.31,
-      "retorno10d": 5.25,
-      "retorno20d": 11.43,
-      "volRatio": 0.79,
-      "señal": "alcista"
+      "retorno5d": 6.0,
+      "retorno10d": 3.61,
+      "retorno20d": 6.14,
+      "volRatio": 0.71,
+      "señal": "neutro"
     },
     "spy": {
       "name": "SPY",
-      "retorno5d": 4.88,
-      "retorno10d": 1.43,
-      "retorno20d": 6.04,
-      "volRatio": 0.71,
+      "retorno5d": 5.5,
+      "retorno10d": 1.34,
+      "retorno20d": 2.18,
+      "volRatio": 0.59,
       "señal": "entradas_mod"
     },
     "tlt": {
       "name": "TLT",
-      "retorno5d": -2.87,
-      "retorno10d": -0.81,
-      "retorno20d": -1.8,
-      "volRatio": 3.3,
+      "retorno5d": -2.14,
+      "retorno10d": -1.46,
+      "retorno20d": -1.96,
+      "volRatio": 2.73,
       "señal": "salidas"
     },
     "hyg": {
       "name": "HYG",
-      "retorno5d": 0.08,
-      "retorno10d": 0.0,
-      "retorno20d": -0.22,
-      "volRatio": 2.56,
+      "retorno5d": 0.16,
+      "retorno10d": -0.18,
+      "retorno20d": -0.3,
+      "volRatio": 2.15,
       "señal": "neutro"
     },
     "gld": {
       "name": "GLD",
-      "retorno5d": -1.21,
-      "retorno10d": -4.36,
-      "retorno20d": 2.61,
-      "volRatio": 0.82,
+      "retorno5d": -1.13,
+      "retorno10d": -6.07,
+      "retorno20d": 1.8,
+      "volRatio": 0.75,
       "señal": "neutro"
     },
     "eem": {
       "name": "EEM",
-      "retorno5d": 1.91,
-      "retorno10d": -0.84,
-      "retorno20d": 6.87,
-      "volRatio": 0.71,
+      "retorno5d": 1.95,
+      "retorno10d": -3.49,
+      "retorno20d": 0.44,
+      "volRatio": 0.56,
       "señal": "neutro"
     },
     "iwm": {
       "name": "IWM",
-      "retorno5d": 2.56,
-      "retorno10d": -1.42,
-      "retorno20d": 4.28,
-      "volRatio": 0.82,
+      "retorno5d": 3.18,
+      "retorno10d": -2.08,
+      "retorno20d": -0.14,
+      "volRatio": 0.69,
       "señal": "entradas_mod"
     },
     "modo": "risk_on",
     "qqq_flows_reales": {
       "dias": [
-        {
-          "fecha": "2026-12-08",
-          "flujo_estimado": 78.4,
-          "cambio": 0.37
-        },
-        {
-          "fecha": "2026-12-09",
-          "flujo_estimado": 263.0,
-          "cambio": 0.91
-        },
         {
           "fecha": "2026-12-10",
           "flujo_estimado": -893.5,
@@ -563,24 +553,32 @@
         },
         {
           "fecha": "2026-12-21",
-          "flujo_estimado": -83.5,
+          "flujo_estimado": -83.8,
           "cambio": -0.28
+        },
+        {
+          "fecha": "2026-12-22",
+          "flujo_estimado": -38.4,
+          "cambio": -0.15
+        },
+        {
+          "fecha": "2026-12-23",
+          "flujo_estimado": 281.1,
+          "cambio": 1.39
         }
       ],
-      "flujo_neto_5d_m": 571.5,
-      "dias_neg_consec": 1,
-      "dias_pos_consec": 0,
-      "señal": "alcista",
-      "descripcion": "Flujo neto +572M$ en 5 días",
-      "zscore_20d": 1.79,
-      "zscore_label": "+1.79σ — flujo por encima de media",
-      "zscore_senal": "alcista",
-      "flujo_acum_actual_m": 1483.3,
+      "flujo_neto_5d_m": 472.5,
+      "dias_neg_consec": 0,
+      "dias_pos_consec": 1,
+      "señal": "neutro",
+      "descripcion": "Flujo neto +472M$ en 5 días",
+      "zscore_20d": 2.08,
+      "zscore_label": "+2.08σ — flujo extremo alcista (anomalía)",
+      "zscore_senal": "alcista_extremo",
+      "flujo_acum_actual_m": 2420.9,
       "divergencia": false,
       "divergencia_desc": "Sin divergencia detectada",
       "serie_fechas_20d": [
-        "2026-11-23",
-        "2026-11-24",
         "2026-11-25",
         "2026-11-27",
         "2026-11-30",
@@ -598,11 +596,11 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-22",
+        "2026-12-23"
       ],
       "serie_precio_20d": [
-        649.9,
-        636.99,
         632.83,
         649.86,
         657.0,
@@ -620,29 +618,31 @@
         637.83,
         666.23,
         676.72,
-        677.99
+        677.99,
+        669.19,
+        677.26
       ],
       "serie_acum_20d": [
-        -519.2,
-        -695.2,
-        594.3,
-        741.1,
-        802.3,
-        1175.5,
-        1161.9,
-        1457.8,
-        1058.1,
-        911.8,
-        990.2,
-        1253.2,
-        359.7,
-        678.7,
-        254.9,
-        -255.0,
-        -132.5,
-        804.5,
-        1566.8,
-        1483.3
+        1289.5,
+        1436.3,
+        1497.5,
+        1870.7,
+        1857.1,
+        2153.0,
+        1753.3,
+        1607.0,
+        1685.4,
+        1948.4,
+        1054.9,
+        1373.9,
+        950.1,
+        440.2,
+        562.7,
+        1499.7,
+        2262.0,
+        2178.2,
+        2139.8,
+        2420.9
       ],
       "fxg_valor": 0,
       "fxg_label": "neutro",
@@ -652,131 +652,131 @@
     }
   },
   "liquidez": {
-    "precio": 27897.919921875,
-    "atr14": 620.25,
+    "precio": 27865.0390625,
+    "atr14": 639.19,
     "zonasResistencia": [
       {
         "nivel": 29695.8,
         "igualdad": true,
         "cnt": 3,
         "reciente": false,
-        "distPct": 6.44
+        "distPct": 6.57
       },
       {
         "nivel": 29877.99,
         "igualdad": true,
         "cnt": 3,
         "reciente": false,
-        "distPct": 7.1
+        "distPct": 7.22
       },
       {
         "nivel": 30734.22,
         "igualdad": true,
         "cnt": 2,
         "reciente": false,
-        "distPct": 10.17
+        "distPct": 10.3
       },
       {
         "nivel": 30614.86,
         "igualdad": true,
         "cnt": 2,
         "reciente": false,
-        "distPct": 9.74
+        "distPct": 9.87
       },
       {
         "nivel": 29946.94,
         "igualdad": false,
         "cnt": 1,
         "reciente": false,
-        "distPct": 7.34
+        "distPct": 7.47
       },
       {
         "nivel": 30195.72,
         "igualdad": false,
         "cnt": 1,
         "reciente": false,
-        "distPct": 8.24
+        "distPct": 8.36
       }
     ],
     "zonasSoporte": [
       {
-        "nivel": 21003.94,
+        "nivel": 20964.32,
         "igualdad": true,
         "cnt": 3,
         "reciente": false,
-        "distPct": -24.71
+        "distPct": -24.76
       },
       {
         "nivel": 24623.21,
         "igualdad": true,
         "cnt": 3,
         "reciente": false,
-        "distPct": -11.74
+        "distPct": -11.63
       },
       {
         "nivel": 24313.86,
         "igualdad": true,
         "cnt": 3,
         "reciente": false,
-        "distPct": -12.85
+        "distPct": -12.74
       },
       {
         "nivel": 21561.71,
         "igualdad": true,
         "cnt": 2,
         "reciente": false,
-        "distPct": -22.71
+        "distPct": -22.62
       },
       {
         "nivel": 22671.62,
         "igualdad": true,
         "cnt": 2,
         "reciente": false,
-        "distPct": -18.73
+        "distPct": -18.64
       },
       {
         "nivel": 22968.79,
         "igualdad": true,
         "cnt": 2,
         "reciente": false,
-        "distPct": -17.67
+        "distPct": -17.57
       }
     ],
     "rangosPorHorizonte": {
       "d2": {
-        "sup": 27587.8,
-        "res": 28208.04
+        "sup": 27545.44,
+        "res": 28184.64
       },
       "d5": {
-        "sup": 27153.62,
-        "res": 28642.22
+        "sup": 27098.01,
+        "res": 28632.07
       },
       "w1": {
-        "sup": 26657.42,
-        "res": 29138.42
+        "sup": 26586.65,
+        "res": 29143.43
       },
       "w2": {
-        "sup": 26037.17,
-        "res": 29758.67
+        "sup": 25947.46,
+        "res": 29782.62
       },
       "w3": {
-        "sup": 25416.93,
-        "res": 30378.91
+        "sup": 25308.26,
+        "res": 30421.82
       },
       "w4": {
-        "sup": 24796.68,
-        "res": 30999.16
+        "sup": 24669.07,
+        "res": 31061.01
       }
     }
   },
   "macro": {
     "curva": {
-      "t3m": 4.42,
-      "t2y": 4.81,
-      "t5y": 4.82,
-      "t10y": 4.98,
-      "t30y": 5.37,
-      "sp10_2": 0.16,
+      "t3m": 4.45,
+      "t2y": 4.85,
+      "t5y": 4.86,
+      "t10y": 5.02,
+      "t30y": 5.41,
+      "sp10_2": 0.17,
       "sp10_3m": 0.57,
       "invertida2y": false,
       "invertida3m": false,
@@ -796,10 +796,10 @@
         "trend": "down"
       },
       "rrpontsyd": {
-        "v": 0.296,
-        "prev": 0.468,
-        "fecha": "2026-12-21",
-        "trend": "down"
+        "v": 1.415,
+        "prev": 0.262,
+        "fecha": "2026-12-23",
+        "trend": "up"
       },
       "fedfunds": {
         "v": 3.88,
@@ -808,48 +808,48 @@
         "trend": "down"
       },
       "sofr": {
-        "v": 4.18,
+        "v": 4.17,
         "prev": 4.17,
-        "fecha": "2026-12-18",
-        "trend": "up"
-      },
-      "hySpread": {
-        "v": 3.65,
-        "prev": 3.71,
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-22",
         "trend": "down"
       },
+      "hySpread": {
+        "v": 3.58,
+        "prev": 3.57,
+        "fecha": "2026-12-22",
+        "trend": "up"
+      },
       "nfci": {
-        "v": -0.433,
-        "prev": -0.429,
-        "fecha": "2026-12-11",
+        "v": -0.438,
+        "prev": -0.433,
+        "fecha": "2026-12-18",
         "trend": "down"
       },
       "t5yie": {
-        "v": 2.13,
-        "prev": 2.13,
-        "fecha": "2026-12-21",
-        "trend": "down"
+        "v": 2.18,
+        "prev": 2.16,
+        "fecha": "2026-12-23",
+        "trend": "up"
       },
       "t10yie": {
-        "v": 2.15,
-        "prev": 2.14,
-        "fecha": "2026-12-21",
+        "v": 2.17,
+        "prev": 2.16,
+        "fecha": "2026-12-23",
         "trend": "up"
       },
       "t5y5y": {
-        "v": 2.17,
-        "prev": 2.15,
-        "fecha": "2026-12-21",
-        "trend": "up"
-      },
-      "tipoReal10y": {
-        "v": 2.84,
-        "prev": 2.86,
-        "fecha": "2026-12-18",
+        "v": 2.16,
+        "prev": 2.16,
+        "fecha": "2026-12-23",
         "trend": "down"
       },
-      "sofrSpread": 0.3,
+      "tipoReal10y": {
+        "v": 2.86,
+        "prev": 2.87,
+        "fecha": "2026-12-22",
+        "trend": "down"
+      },
+      "sofrSpread": 0.29,
       "wlcflpcl": {
         "v": 8921.0,
         "prev": 8859.0,
@@ -859,31 +859,31 @@
       "cpi_yoy": -1.0
     },
     "liquidezNeta": {
-      "valor": 5900003.0,
+      "valor": 5900002.0,
       "trend": "up",
       "walcl": 6749679.0,
       "wtregen": 849676.0,
-      "rrpontsyd": 0.296,
-      "desc": "Liquidez Neta = WALCL - TGA - RRP = 5,900,003M"
+      "rrpontsyd": 1.415,
+      "desc": "Liquidez Neta = WALCL - TGA - RRP = 5,900,002M"
     },
     "tiposRealesOro": {
-      "tipoReal": 2.84,
+      "tipoReal": 2.86,
       "señal": "drenaje_extremo",
       "alerta": true,
-      "desc": "🔴 Tipos reales muy altos (2.84%) — ASFIXIA A NASDAQ, capital rota a renta fija",
-      "oroPrice": 3635.8999
+      "desc": "🔴 Tipos reales muy altos (2.86%) — ASFIXIA A NASDAQ, capital rota a renta fija",
+      "oroPrice": 3618.6001
     },
     "dxy": {
-      "corr30d": 0.093,
-      "corr90d": 0.067,
+      "corr30d": 0.069,
+      "corr90d": 0.074,
       "señal": "neutro",
-      "desc": "DXY estable (ROC5=0.23%) — correlación 30d=0.093, 90d=0.067"
+      "desc": "DXY estable (ROC5=-0.23%) — correlación 30d=0.069, 90d=0.074"
     },
     "score": 3.0,
     "proxy_china": {
-      "roc_cny_20d": 0.56,
-      "roc_soxx_20d": 6.94,
-      "corr_cny_soxx_30d": 0.091,
+      "roc_cny_20d": 0.42,
+      "roc_soxx_20d": 2.08,
+      "corr_cny_soxx_30d": 0.338,
       "senal": "semis_liderando",
       "desc": "Semiconductores liderando - viento de cola tecnologico",
       "score": 1.0,
@@ -893,28 +893,28 @@
     }
   },
   "regimen_macro": {
-    "regimen": "desaceleracion",
-    "regimen_es": "Desaceleración",
-    "color": "am",
-    "emoji": "🟡",
-    "stress": 35.2,
+    "regimen": "expansion",
+    "regimen_es": "Expansión",
+    "color": "gr",
+    "emoji": "🟢",
+    "stress": 32.8,
     "tendencia": "mejorando",
-    "señal": "Señales mixtas · tensiones moderadas · vigilar HYG y curva de tipos",
+    "señal": "Condiciones favorables · volatilidad baja · crédito fluido · Fed acomodaticia",
     "fed_qe": true,
     "componentes": {
       "vix_pct": 44.5,
-      "vxn_pct": 56.8,
+      "vxn_pct": 48.9,
       "nfci_pct": 34.0,
       "skew_pct": 85.2,
       "hyg_estres_pct": 6.8,
-      "vts_estres_pct": 27.3,
-      "curva_estres_pct": 68.1,
+      "vts_estres_pct": 10.7,
+      "curva_estres_pct": 68.5,
       "hyg_pct": 6.8,
-      "vts_pct": 27.3,
-      "curva_pct": 68.1
+      "vts_pct": 10.7,
+      "curva_pct": 68.5
     },
     "umbrales": {
-      "p33": 33.8,
+      "p33": 33.7,
       "p66": 38.7,
       "p88": 42.6
     }
@@ -922,11 +922,9 @@
   "señales_derivadas": {
     "ratios": {
       "qqq_spy": {
-        "valor": 0.9269,
-        "pct": 97.7,
+        "valor": 0.9221,
+        "pct": 97.5,
         "spark": [
-          0.9368,
-          0.9411,
           0.9417,
           0.9446,
           0.9349,
@@ -1014,17 +1012,17 @@
           0.9178,
           0.928,
           0.932,
-          0.9269
+          0.9269,
+          0.9183,
+          0.9221
         ],
         "señal": "extremo_alcista",
         "desc": "Tech premium vs mercado amplio"
       },
       "iwm_spy": {
-        "valor": 0.3658,
-        "pct": 3.2,
+        "valor": 0.3632,
+        "pct": 2.5,
         "spark": [
-          0.3919,
-          0.3902,
           0.393,
           0.3935,
           0.3912,
@@ -1112,17 +1110,17 @@
           0.3714,
           0.3684,
           0.3668,
-          0.3658
+          0.3658,
+          0.3645,
+          0.3632
         ],
         "señal": "risk_off",
         "desc": "Small caps vs large caps (breadth de riesgo)"
       },
       "soxx_qqq": {
-        "valor": 0.2176,
-        "pct": 0.4,
+        "valor": 0.2113,
+        "pct": 0.3,
         "spark": [
-          0.7553,
-          0.7523,
           0.7529,
           0.7661,
           0.7406,
@@ -1210,7 +1208,9 @@
           0.2142,
           0.2229,
           0.2194,
-          0.2176
+          0.2176,
+          0.2101,
+          0.2113
         ],
         "señal": "rezago_semis",
         "desc": "Semiconductores vs Nasdaq (liderazgo tech)"
@@ -1219,8 +1219,6 @@
         "valor": 0.0163,
         "pct": 7.9,
         "spark": [
-          0.0166,
-          0.0163,
           0.0165,
           0.0164,
           0.0163,
@@ -1308,17 +1306,17 @@
           0.0156,
           0.016,
           0.0161,
+          0.0163,
+          0.0163,
           0.0163
         ],
         "señal": "risk_off",
         "desc": "Cobre/Oro — ciclo global (alto=expansión, bajo=refugio)"
       },
       "eem_spy": {
-        "valor": 0.0787,
-        "pct": 6.3,
+        "valor": 0.0775,
+        "pct": 4.4,
         "spark": [
-          0.0849,
-          0.086,
           0.0857,
           0.0858,
           0.0871,
@@ -1406,17 +1404,17 @@
           0.0802,
           0.08,
           0.0784,
-          0.0787
+          0.0787,
+          0.0778,
+          0.0775
         ],
         "señal": "refugio_eeuu",
         "desc": "Emergentes vs EEUU (apetito riesgo global)"
       },
       "xlk_spy": {
-        "valor": 0.2305,
-        "pct": 26.7,
+        "valor": 0.2271,
+        "pct": 23.0,
         "spark": [
-          0.2415,
-          0.2445,
           0.2452,
           0.2448,
           0.2463,
@@ -1504,16 +1502,16 @@
           0.2249,
           0.2301,
           0.2313,
-          0.2305
+          0.2305,
+          0.2261,
+          0.2271
         ],
         "desc": "Tech/SPY — concentración tech"
       },
       "xlf_spy": {
-        "valor": 0.0751,
-        "pct": 54.5,
+        "valor": 0.0756,
+        "pct": 63.4,
         "spark": [
-          0.075,
-          0.0749,
           0.0749,
           0.0745,
           0.0754,
@@ -1601,16 +1599,16 @@
           0.0764,
           0.0754,
           0.0755,
-          0.0751
+          0.0751,
+          0.0758,
+          0.0756
         ],
         "desc": "Financiero/SPY — salud banca"
       },
       "xle_spy": {
-        "valor": 0.0828,
-        "pct": 49.6,
+        "valor": 0.0838,
+        "pct": 59.3,
         "spark": [
-          0.079,
-          0.0785,
           0.0797,
           0.081,
           0.083,
@@ -1698,16 +1696,16 @@
           0.0822,
           0.0816,
           0.0826,
-          0.0828
+          0.0828,
+          0.0843,
+          0.0838
         ],
         "desc": "Energía/SPY — ciclo inflación"
       }
     },
     "volatilidad": {
-      "realized_vol_20d": 38.4,
+      "realized_vol_20d": 29.5,
       "realized_vol_20d_spark": [
-        25.39,
-        24.59,
         23.8,
         23.85,
         24.0,
@@ -1795,16 +1793,16 @@
         41.86,
         44.87,
         44.31,
-        38.37
+        38.37,
+        30.41,
+        29.53
       ],
       "vix_risk_premium": {
-        "valor": -21.4,
-        "pct": 5.9,
-        "vix_actual": 17.0,
-        "rv_actual": 38.4,
+        "valor": -13.8,
+        "pct": 10.4,
+        "vix_actual": 15.7,
+        "rv_actual": 29.5,
         "spark": [
-          -10.84,
-          -9.96,
           -9.55,
           -8.66,
           -8.16,
@@ -1892,16 +1890,16 @@
           -18.09,
           -24.49,
           -26.92,
-          -21.37
+          -21.37,
+          -13.06,
+          -13.85
         ],
         "señal": "peligro_subestimado",
-        "desc": "VIX 17.0 vs RV20d 38.4% → prima=-21.4"
+        "desc": "VIX 15.7 vs RV20d 29.5% → prima=-13.8"
       },
       "vix9d_vix": {
-        "valor": 0.872,
+        "valor": 0.813,
         "spark": [
-          0.8356,
-          0.8027,
           0.826,
           0.8194,
           0.7622,
@@ -1989,17 +1987,17 @@
           0.9781,
           0.9558,
           0.8217,
-          0.8724
+          0.8724,
+          0.8646,
+          0.8131
         ],
         "señal": "calma_corto",
         "desc": "VIX9D/VIX: >1.1=pánico spot, <0.9=calma inmediata"
       },
       "move": {
-        "valor": 86.9,
-        "pct": 50.4,
+        "valor": 85.1,
+        "pct": 47.0,
         "spark": [
-          75.46,
-          77.92,
           72.09,
           69.23,
           69.58,
@@ -2087,18 +2085,18 @@
           86.56,
           87.84,
           87.04,
-          86.93
+          86.93,
+          86.89,
+          85.05
         ],
         "señal": "normal",
         "desc": "MOVE Index: VIX de los bonos del Tesoro"
       }
     },
     "corr_qqq_tlt_20d": {
-      "valor": -0.446,
-      "pct": 31.5,
+      "valor": -0.685,
+      "pct": 6.7,
       "spark": [
-        0.241,
-        0.312,
         0.382,
         0.389,
         0.339,
@@ -2186,17 +2184,18 @@
         -0.458,
         -0.549,
         -0.557,
-        -0.446
+        -0.446,
+        -0.658,
+        -0.685
       ],
       "señal": "vuelo_calidad",
-      "desc": "Corr -0.45 · Normal<0 · Crisis>0"
+      "desc": "Corr -0.69 · Normal<0 · Crisis>0"
     },
     "btc_momentum": {
-      "precio": 44984.0,
-      "ret_20d": -25.0,
-      "pct_ret": 11.1,
+      "precio": 47984.0,
+      "ret_20d": -19.4,
+      "pct_ret": 45.1,
       "spark": [
-        63548.0,
         63995.0,
         63193.0,
         64127.0,
@@ -2285,7 +2284,8 @@
         45703.0,
         47047.0,
         46406.0,
-        44984.0
+        44984.0,
+        47984.0
       ],
       "señal": "risk_off",
       "desc": "Bitcoin momentum 20d como termómetro risk-on"
@@ -2295,31 +2295,29 @@
       "label": "Atractiva",
       "color": "gr",
       "yields": {
-        "irx_3m": 4.3,
-        "fvx_5y": 4.85,
-        "tnx_10y": 5.01,
-        "tyx_30y": 5.4
+        "irx_3m": 4.34,
+        "fvx_5y": 4.87,
+        "tnx_10y": 5.03,
+        "tyx_30y": 5.43
       },
-      "tnx_chg30": -0.04,
-      "tlt_chg30": -0.5,
-      "curva": 0.71,
+      "tnx_chg30": 0.11,
+      "tlt_chg30": -2.2,
+      "curva": 0.69,
       "curva_forma": "Normal",
-      "tnx_pct": 91.3,
+      "tnx_pct": 91.5,
       "tlt_dur_pct": 55.4,
-      "curva_pct": 31.9,
+      "curva_pct": 31.5,
       "spark_score": [
-        59.1,
-        60.2,
         61.1,
         60.3,
-        58.6,
+        58.5,
         59.3,
         59.6,
         60.1,
         60.9,
         61.6,
         61.5,
-        61.2,
+        61.1,
         61.3,
         61.3,
         61.6,
@@ -2332,13 +2330,13 @@
         62.3,
         63.2,
         62.4,
-        62.5,
+        62.4,
         65.0,
         65.8,
         66.1,
-        67.2,
+        67.3,
         67.5,
-        68.4,
+        68.5,
         68.2,
         68.7,
         68.9,
@@ -2360,14 +2358,14 @@
         62.5,
         63.9,
         62.8,
-        62.0,
+        61.9,
         61.5,
         62.3,
         61.1,
         60.4,
         60.7,
-        60.5,
-        60.5,
+        60.4,
+        60.4,
         62.4,
         64.4,
         65.4,
@@ -2386,22 +2384,22 @@
         63.2,
         63.2,
         62.0,
-        61.7,
-        61.7,
+        61.6,
+        61.6,
         60.4,
         60.0,
         59.2,
-        58.5,
+        58.4,
         58.0,
         59.3,
         60.8,
-        61.0,
+        60.9,
+        61.5,
+        61.3,
         61.5,
         61.5
       ],
       "spark_tnx": [
-        4.68,
-        4.68,
         4.64,
         4.7,
         4.72,
@@ -2489,11 +2487,11 @@
         4.89,
         4.97,
         4.98,
-        5.01
+        5.01,
+        5.01,
+        5.03
       ],
       "spark_tlt": [
-        82.11,
-        82.59,
         82.04,
         81.35,
         81.66,
@@ -2581,11 +2579,13 @@
         81.64,
         80.58,
         80.34,
-        79.98
+        79.98,
+        79.88,
+        79.89
       ],
       "plazo": "Mixto / barbell",
       "plazo_desc": "Yields estables, curva normal. Combinar IRX + bonos medios (5-10y).",
-      "desc": "Yield 10y: 5.01% (p91) · Curva 10y-3m: +0.71% (Normal) · TLT: $79.98"
+      "desc": "Yield 10y: 5.03% (p91) · Curva 10y-3m: +0.69% (Normal) · TLT: $79.89"
     }
   },
   "scores": {
@@ -2596,43 +2596,43 @@
       "vix": 5,
       "flujos": 2.5,
       "giro": 0.0,
-      "amplitud": -0.8
+      "amplitud": 0.7
     },
     "horizontes": {
       "d2": {
-        "score": 3.6,
+        "score": 3.7,
         "estado": "alcista",
-        "conf": 36,
+        "conf": 37,
         "pesos": "28%T+23%V+13%F+10%G+10%M+10%C+6%A"
       },
       "d5": {
-        "score": 3.1,
+        "score": 3.2,
         "estado": "alcista",
-        "conf": 31,
+        "conf": 32,
         "pesos": "23%T+18%V+14%M+14%C+13%F+9%G+9%A"
       },
       "w1": {
-        "score": 2.7,
+        "score": 2.8,
         "estado": "alcista_mod",
-        "conf": 27,
+        "conf": 28,
         "pesos": "19%M+19%C+18%T+14%V+13%F+9%G+8%A"
       },
       "w2": {
-        "score": 2.5,
+        "score": 2.7,
         "estado": "alcista_mod",
-        "conf": 25,
+        "conf": 27,
         "pesos": "23%M+23%C+18%T+13%F+9%A+9%V+5%G"
       },
       "w3": {
-        "score": 2.2,
+        "score": 2.3,
         "estado": "alcista_mod",
-        "conf": 22,
+        "conf": 23,
         "pesos": "28%M+28%C+13%T+11%F+8%A+7%V+5%G"
       },
       "w4": {
-        "score": 1.7,
+        "score": 1.9,
         "estado": "alcista_mod",
-        "conf": 17,
+        "conf": 19,
         "pesos": "32%M+32%C+10%A+9%F+8%T+5%G+4%V"
       }
     }
@@ -3009,7 +3009,7 @@
       "2026-10-01",
       "2026-11-01",
       "2026-12-01",
-      "2026-12-21"
+      "2026-12-23"
     ],
     "buyhold_ndx": [
       1.003,
@@ -3258,7 +3258,7 @@
       20.771,
       19.06,
       18.743,
-      18.998
+      18.975
     ],
     "estrategia_score": [
       1.002,
@@ -3507,7 +3507,7 @@
       21.074,
       19.695,
       19.745,
-      20.078
+      20.061
     ],
     "estrategia_deterioro": [
       1.002,
@@ -3756,7 +3756,7 @@
       24.367,
       22.772,
       22.83,
-      23.215
+      23.195
     ],
     "estrategia_freno": [
       1.002,
@@ -4005,7 +4005,7 @@
       29.566,
       27.631,
       27.942,
-      28.213
+      28.189
     ],
     "estrategia_refugio": [
       1.0,
@@ -4254,7 +4254,7 @@
       34.179,
       32.087,
       32.221,
-      32.891
+      32.863
     ],
     "sistema_v2_p50": [
       1.001,
@@ -4503,7 +4503,7 @@
       15.825,
       15.3,
       15.422,
-      15.54
+      15.569
     ],
     "sistema_v2_p80": [
       1.001,
@@ -4752,7 +4752,7 @@
       28.771,
       27.817,
       28.039,
-      28.254
+      28.307
     ],
     "anticipacion_2d": [
       0.999,
@@ -5001,7 +5001,7 @@
       8.201,
       7.865,
       7.781,
-      7.851
+      7.829
     ],
     "anticipacion_3d": [
       0.998,
@@ -5250,7 +5250,7 @@
       8.407,
       7.971,
       7.934,
-      8.011
+      8.02
     ],
     "asignacion_30_70": [
       1.001,
@@ -5748,7 +5748,7 @@
       6.021,
       5.781,
       5.754,
-      5.803
+      5.801
     ],
     "asignacion_60_40": [
       1.002,
@@ -5997,7 +5997,7 @@
       7.838,
       7.458,
       7.408,
-      7.48
+      7.476
     ],
     "asignacion_70_30": [
       1.002,
@@ -6246,16 +6246,16 @@
       10.099,
       9.524,
       9.438,
-      9.54
+      9.533
     ],
     "metricas": {
       "buyhold": {
-        "cagr_pct": 15.49,
+        "cagr_pct": 15.48,
         "max_dd_pct": -53.71,
         "sharpe": 0.68
       },
       "estrategia": {
-        "cagr_pct": 15.81,
+        "cagr_pct": 15.8,
         "max_dd_pct": -35.67,
         "sharpe": 0.86
       },
@@ -6280,17 +6280,17 @@
         "sharpe": 0.68
       },
       "estrategia_deterioro": {
-        "cagr_pct": 16.63,
+        "cagr_pct": 16.62,
         "max_dd_pct": -35.21,
         "sharpe": 0.89
       },
       "estrategia_freno": {
-        "cagr_pct": 17.75,
+        "cagr_pct": 17.74,
         "max_dd_pct": -26.07,
         "sharpe": 1.06
       },
       "estrategia_refugio": {
-        "cagr_pct": 18.65,
+        "cagr_pct": 18.64,
         "max_dd_pct": -31.81,
         "sharpe": 1.03
       },
@@ -6305,7 +6305,7 @@
         "sharpe": 1.39
       },
       "anticipacion_2d": {
-        "cagr_pct": 10.62,
+        "cagr_pct": 10.6,
         "max_dd_pct": -28.42,
         "sharpe": 0.97
       },
@@ -6563,7 +6563,7 @@
         "2026-10-01",
         "2026-11-01",
         "2026-12-01",
-        "2026-12-21"
+        "2026-12-23"
       ],
       "simplificada_pct": [
         80.0,
@@ -7566,7 +7566,7 @@
         "v2_p50_pct": 35.0,
         "v2_p80_pct": 35.0,
         "anticipacion_pct": 50.0,
-        "fecha": "2026-12-21"
+        "fecha": "2026-12-23"
       }
     },
     "score_anticipacion_hoy": 37.0,
@@ -7576,7 +7576,7 @@
     "anticipacion_aviso": "Módulo EN VALIDACIÓN — a diferencia de las demás capas, esta SÍ está validada por predecir el retorno FUTURO (2-3 días), no por reaccionar a hoy. No controla exposición real todavía.",
     "periodo": {
       "desde": "2006-07-18",
-      "hasta": "2026-12-21"
+      "hasta": "2026-12-23"
     },
     "limitaciones": "Risk score simplificado: RSI+VIX+VIX Term Structure+COT percentil. No incluye Fear&Greed, breadth Mag7/NDX100 ni curva 2Y-10Y por falta de historico diario — el score real de produccion seria mas defensivo en crisis que esta aproximacion. La curva 'estrategia_deterioro' es EXPERIMENTAL (ver modulo_deterioro) y antes de 2007-04-11 usa la misma exposicion que 'estrategia_score' por no tener aun dato de HYG. La curva 'estrategia_freno' aplica el freno de volatilidad independiente (Parte 2.1, EXPERIMENTAL) como techo sobre exp_pct — nunca sube la exposicion, solo la recorta en percentiles de volatilidad extremos.",
     "fuente": "calcular_backtest_comparativo (historico_maestro.csv + COT real)"
@@ -7587,11 +7587,13 @@
     "hoy": {
       "exp_deterioro_pct": 80.0,
       "exp_base_pct": 80.0,
-      "n_senales": 0,
-      "senales_activas": [],
+      "n_senales": 1,
+      "senales_activas": [
+        "Amplitud divergente (IWM/SPY)"
+      ],
       "activo": false,
       "reentrada_boost": false,
-      "texto": "NORMAL — 0 de 5 señales de deterioro. Sin freno activo, exposición igual a la base (80%)."
+      "texto": "NORMAL — 1 de 5 señales de deterioro. Sin freno activo, exposición igual a la base (80%)."
     },
     "serie_historica": [
       {
@@ -10428,31 +10430,33 @@
         "equity_base": 16.365
       },
       {
-        "fecha": "2026-12-21",
+        "fecha": "2026-12-23",
         "exp_deterioro": 80.0,
         "exp_base": 80.0,
-        "n_senales": 0,
+        "n_senales": 1,
         "activo": false,
         "reentrada_boost": false,
-        "senales_activas": [],
-        "equity_deterioro": 19.635,
-        "equity_base": 16.867
+        "senales_activas": [
+          "Amplitud divergente (IWM/SPY)"
+        ],
+        "equity_deterioro": 19.618,
+        "equity_base": 16.852
       }
     ],
     "metricas": {
       "base": {
-        "cagr_pct": 15.39,
+        "cagr_pct": 15.38,
         "max_dd_pct": -35.67,
-        "sharpe": 0.843
+        "sharpe": 0.842
       },
       "deterioro": {
-        "cagr_pct": 16.28,
+        "cagr_pct": 16.27,
         "max_dd_pct": -35.21,
-        "sharpe": 0.87
+        "sharpe": 0.869
       },
       "periodo": {
         "desde": "2007-04-12",
-        "hasta": "2026-12-21"
+        "hasta": "2026-12-23"
       }
     },
     "familias_definicion": {
@@ -10471,10 +10475,10 @@
     "aviso": "Módulo EN VALIDACIÓN — capa TOTALMENTE INDEPENDIENTE del score de dirección (no multiplica sobre exp_base ni sobre ningún otro score). No controla la exposición real todavía, solo observa.",
     "filosofia": "Calibrado deliberadamente generoso: solo actúa en extremos reales de volatilidad (percentil ≥75), acorde a una inversión a muy largo plazo que prioriza capturar rentabilidad y rebotes sobre minimizar cualquier drawdown.",
     "hoy": {
-      "vol_score_percentil": 91.2,
-      "zona": "fuerte",
-      "techo_exposicion_pct": 60.0,
-      "texto": "FRENO FUERTE — volatilidad en percentil 91. Techo experimental de exposición: 60%."
+      "vol_score_percentil": 78.6,
+      "zona": "leve",
+      "techo_exposicion_pct": 85.0,
+      "texto": "FRENO LEVE — volatilidad en percentil 79. Techo experimental de exposición: 85%."
     },
     "serie_historica": [
       {
@@ -12083,25 +12087,25 @@
         "cap_pct": 60.0
       },
       {
-        "fecha": "2026-12-21",
-        "vol_score": 91.2,
-        "cap_pct": 60.0
+        "fecha": "2026-12-23",
+        "vol_score": 78.6,
+        "cap_pct": 85.0
       }
     ],
     "metricas": {
       "buyhold_ndx": {
-        "cagr_pct": 6.99,
+        "cagr_pct": 6.98,
         "max_dd_pct": -82.44,
         "sharpe": 0.382
       },
       "buyhold_con_freno": {
         "cagr_pct": 13.16,
         "max_dd_pct": -71.92,
-        "sharpe": 0.688
+        "sharpe": 0.687
       },
       "periodo": {
         "desde": "2000-03-28",
-        "hasta": "2026-12-21"
+        "hasta": "2026-12-23"
       },
       "dias_freno_activo_pct": 23.0
     },
@@ -14926,31 +14930,31 @@
         "eq_refugio_dinamico": 27.04
       },
       {
-        "fecha": "2026-12-21",
+        "fecha": "2026-12-23",
         "flight": false,
         "exp_base_pct": 80.0,
-        "eq_solo_cash": 17.113,
-        "eq_refugio_dinamico": 27.977
+        "eq_solo_cash": 17.099,
+        "eq_refugio_dinamico": 27.953
       }
     ],
     "metricas": {
       "solo_cash": {
-        "cagr_pct": 15.47,
+        "cagr_pct": 15.46,
         "max_dd_pct": -35.67,
         "sharpe": 0.938
       },
       "refugio_dinamico": {
-        "cagr_pct": 18.39,
+        "cagr_pct": 18.38,
         "max_dd_pct": -31.81,
-        "sharpe": 1.115
+        "sharpe": 1.114
       },
       "periodo": {
         "desde": "2007-04-12",
-        "hasta": "2026-12-21"
+        "hasta": "2026-12-23"
       },
       "dias_flight_pct": 11.2,
       "referencia_activos": {
-        "tlt_cagr_pct": 2.6,
+        "tlt_cagr_pct": 2.59,
         "irx_cagr_pct": 1.52,
         "nota": "Rentabilidad anualizada de cada activo refugio SOLO (100% en ese activo, sin NDX), en el mismo periodo — para dar contexto de qué tan buena/mala fue la elección cada año."
       }
@@ -15473,217 +15477,217 @@
     "precio": 695.26,
     "vencimientos": [
       {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-24",
         "maxPain": 665.0,
-        "distPct": -1.92,
+        "distPct": -1.81,
         "topCalls": [
           {
-            "strike": 715.0,
-            "oi": 5196,
-            "vol": 761,
-            "dist": 5.46
+            "strike": 685.0,
+            "oi": 15053,
+            "vol": 18082,
+            "dist": 1.14
           },
           {
             "strike": 700.0,
-            "oi": 3685,
-            "vol": 9544,
-            "dist": 3.25
+            "oi": 13859,
+            "vol": 2257,
+            "dist": 3.36
           },
           {
-            "strike": 660.0,
-            "oi": 3058,
-            "vol": 177,
-            "dist": -2.65
+            "strike": 690.0,
+            "oi": 12416,
+            "vol": 17075,
+            "dist": 1.88
           },
           {
-            "strike": 685.0,
-            "oi": 3048,
-            "vol": 25460,
-            "dist": 1.03
+            "strike": 670.0,
+            "oi": 11526,
+            "vol": 24557,
+            "dist": -1.07
           },
           {
-            "strike": 677.0,
-            "oi": 2298,
-            "vol": 37044,
-            "dist": -0.15
+            "strike": 680.0,
+            "oi": 10184,
+            "vol": 62865,
+            "dist": 0.4
           }
         ],
         "topPuts": [
           {
-            "strike": 636.0,
-            "oi": 6124,
-            "vol": 481,
-            "dist": -6.19
+            "strike": 640.0,
+            "oi": 13603,
+            "vol": 2105,
+            "dist": -5.5
           },
           {
-            "strike": 655.0,
-            "oi": 3495,
-            "vol": 2689,
-            "dist": -3.39
+            "strike": 660.0,
+            "oi": 12532,
+            "vol": 25417,
+            "dist": -2.55
           },
           {
-            "strike": 605.0,
-            "oi": 2317,
-            "vol": 162,
-            "dist": -10.77
+            "strike": 650.0,
+            "oi": 11146,
+            "vol": 3716,
+            "dist": -4.03
           },
           {
-            "strike": 600.0,
-            "oi": 2141,
-            "vol": 123,
-            "dist": -11.5
+            "strike": 610.0,
+            "oi": 10846,
+            "vol": 692,
+            "dist": -9.93
           },
           {
-            "strike": 673.0,
-            "oi": 2127,
-            "vol": 23793,
-            "dist": -0.74
+            "strike": 635.0,
+            "oi": 10726,
+            "vol": 308,
+            "dist": -6.24
           }
         ],
         "señal": "neutro",
         "desc": "Max Pain 665 — precio cerca, zona equilibrio"
       },
       {
-        "fecha": "2026-12-23",
-        "maxPain": 660.0,
-        "distPct": -2.65,
+        "fecha": "2026-12-28",
+        "maxPain": 658.0,
+        "distPct": -2.84,
         "topCalls": [
           {
-            "strike": 640.0,
-            "oi": 5655,
-            "vol": 2,
-            "dist": -5.6
+            "strike": 645.0,
+            "oi": 4860,
+            "vol": 8,
+            "dist": -4.76
           },
           {
-            "strike": 680.0,
-            "oi": 4510,
-            "vol": 27589,
-            "dist": 0.3
+            "strike": 650.0,
+            "oi": 3232,
+            "vol": 14,
+            "dist": -4.03
           },
           {
-            "strike": 690.0,
-            "oi": 3470,
-            "vol": 14729,
-            "dist": 1.77
+            "strike": 700.0,
+            "oi": 3079,
+            "vol": 2431,
+            "dist": 3.36
           },
           {
-            "strike": 676.0,
-            "oi": 2590,
-            "vol": 4531,
-            "dist": -0.29
+            "strike": 655.0,
+            "oi": 2625,
+            "vol": 26,
+            "dist": -3.29
           },
           {
-            "strike": 675.0,
-            "oi": 2328,
-            "vol": 4158,
-            "dist": -0.44
+            "strike": 660.0,
+            "oi": 2046,
+            "vol": 241,
+            "dist": -2.55
           }
         ],
         "topPuts": [
           {
-            "strike": 640.0,
-            "oi": 5532,
-            "vol": 316,
-            "dist": -5.6
-          },
-          {
-            "strike": 611.0,
-            "oi": 4141,
-            "vol": 227,
-            "dist": -9.88
+            "strike": 669.0,
+            "oi": 2204,
+            "vol": 1482,
+            "dist": -1.22
           },
           {
             "strike": 660.0,
-            "oi": 3145,
-            "vol": 11159,
-            "dist": -2.65
+            "oi": 2120,
+            "vol": 4022,
+            "dist": -2.55
           },
           {
-            "strike": 665.0,
-            "oi": 2910,
-            "vol": 5970,
-            "dist": -1.92
+            "strike": 615.0,
+            "oi": 1764,
+            "vol": 4,
+            "dist": -9.19
+          },
+          {
+            "strike": 640.0,
+            "oi": 1652,
+            "vol": 2984,
+            "dist": -5.5
           },
           {
             "strike": 650.0,
-            "oi": 2140,
-            "vol": 1171,
-            "dist": -4.13
+            "oi": 1496,
+            "vol": 19587,
+            "dist": -4.03
+          }
+        ],
+        "señal": "neutro",
+        "desc": "Max Pain 658 — precio cerca, zona equilibrio"
+      },
+      {
+        "fecha": "2026-12-29",
+        "maxPain": 660.0,
+        "distPct": -2.55,
+        "topCalls": [
+          {
+            "strike": 670.0,
+            "oi": 18266,
+            "vol": 2017,
+            "dist": -1.07
+          },
+          {
+            "strike": 685.0,
+            "oi": 2051,
+            "vol": 5033,
+            "dist": 1.14
+          },
+          {
+            "strike": 665.0,
+            "oi": 1576,
+            "vol": 56,
+            "dist": -1.81
+          },
+          {
+            "strike": 680.0,
+            "oi": 1251,
+            "vol": 1103,
+            "dist": 0.4
+          },
+          {
+            "strike": 700.0,
+            "oi": 949,
+            "vol": 921,
+            "dist": 3.36
+          }
+        ],
+        "topPuts": [
+          {
+            "strike": 660.0,
+            "oi": 5943,
+            "vol": 15222,
+            "dist": -2.55
+          },
+          {
+            "strike": 646.0,
+            "oi": 1479,
+            "vol": 112,
+            "dist": -4.62
+          },
+          {
+            "strike": 600.0,
+            "oi": 1473,
+            "vol": 45,
+            "dist": -11.41
+          },
+          {
+            "strike": 650.0,
+            "oi": 989,
+            "vol": 660,
+            "dist": -4.03
+          },
+          {
+            "strike": 638.0,
+            "oi": 846,
+            "vol": 113,
+            "dist": -5.8
           }
         ],
         "señal": "neutro",
         "desc": "Max Pain 660 — precio cerca, zona equilibrio"
-      },
-      {
-        "fecha": "2026-12-24",
-        "maxPain": 662.0,
-        "distPct": -2.36,
-        "topCalls": [
-          {
-            "strike": 685.0,
-            "oi": 13686,
-            "vol": 7984,
-            "dist": 1.03
-          },
-          {
-            "strike": 670.0,
-            "oi": 11706,
-            "vol": 1471,
-            "dist": -1.18
-          },
-          {
-            "strike": 681.0,
-            "oi": 7807,
-            "vol": 1888,
-            "dist": 0.44
-          },
-          {
-            "strike": 675.0,
-            "oi": 7389,
-            "vol": 5959,
-            "dist": -0.44
-          },
-          {
-            "strike": 661.0,
-            "oi": 7267,
-            "vol": 12,
-            "dist": -2.51
-          }
-        ],
-        "topPuts": [
-          {
-            "strike": 640.0,
-            "oi": 13510,
-            "vol": 3861,
-            "dist": -5.6
-          },
-          {
-            "strike": 635.0,
-            "oi": 10939,
-            "vol": 2267,
-            "dist": -6.34
-          },
-          {
-            "strike": 610.0,
-            "oi": 10790,
-            "vol": 377,
-            "dist": -10.03
-          },
-          {
-            "strike": 630.0,
-            "oi": 8709,
-            "vol": 1259,
-            "dist": -7.08
-          },
-          {
-            "strike": 655.0,
-            "oi": 8028,
-            "vol": 7210,
-            "dist": -3.39
-          }
-        ],
-        "señal": "neutro",
-        "desc": "Max Pain 662 — precio cerca, zona equilibrio"
       }
     ],
     "v1": {
@@ -15728,146 +15732,146 @@
       "desc": "Max Pain=660.0 (-5.1%) - precio por encima, presion bajista al vencimiento"
     },
     "v2": {
-      "fecha": "2026-12-23",
-      "maxPain": 660.0,
-      "distPct": -2.65,
+      "fecha": "2026-12-28",
+      "maxPain": 658.0,
+      "distPct": -2.84,
       "topCalls": [
         {
-          "strike": 640.0,
-          "oi": 5655,
-          "vol": 2,
-          "dist": -5.6
+          "strike": 645.0,
+          "oi": 4860,
+          "vol": 8,
+          "dist": -4.76
         },
         {
-          "strike": 680.0,
-          "oi": 4510,
-          "vol": 27589,
-          "dist": 0.3
+          "strike": 650.0,
+          "oi": 3232,
+          "vol": 14,
+          "dist": -4.03
         },
         {
-          "strike": 690.0,
-          "oi": 3470,
-          "vol": 14729,
-          "dist": 1.77
+          "strike": 700.0,
+          "oi": 3079,
+          "vol": 2431,
+          "dist": 3.36
         },
         {
-          "strike": 676.0,
-          "oi": 2590,
-          "vol": 4531,
-          "dist": -0.29
+          "strike": 655.0,
+          "oi": 2625,
+          "vol": 26,
+          "dist": -3.29
         },
         {
-          "strike": 675.0,
-          "oi": 2328,
-          "vol": 4158,
-          "dist": -0.44
+          "strike": 660.0,
+          "oi": 2046,
+          "vol": 241,
+          "dist": -2.55
         }
       ],
       "topPuts": [
         {
-          "strike": 640.0,
-          "oi": 5532,
-          "vol": 316,
-          "dist": -5.6
-        },
-        {
-          "strike": 611.0,
-          "oi": 4141,
-          "vol": 227,
-          "dist": -9.88
+          "strike": 669.0,
+          "oi": 2204,
+          "vol": 1482,
+          "dist": -1.22
         },
         {
           "strike": 660.0,
-          "oi": 3145,
-          "vol": 11159,
-          "dist": -2.65
+          "oi": 2120,
+          "vol": 4022,
+          "dist": -2.55
         },
         {
-          "strike": 665.0,
-          "oi": 2910,
-          "vol": 5970,
-          "dist": -1.92
+          "strike": 615.0,
+          "oi": 1764,
+          "vol": 4,
+          "dist": -9.19
+        },
+        {
+          "strike": 640.0,
+          "oi": 1652,
+          "vol": 2984,
+          "dist": -5.5
         },
         {
           "strike": 650.0,
-          "oi": 2140,
-          "vol": 1171,
-          "dist": -4.13
+          "oi": 1496,
+          "vol": 19587,
+          "dist": -4.03
+        }
+      ],
+      "señal": "neutro",
+      "desc": "Max Pain 658 — precio cerca, zona equilibrio"
+    },
+    "v3": {
+      "fecha": "2026-12-29",
+      "maxPain": 660.0,
+      "distPct": -2.55,
+      "topCalls": [
+        {
+          "strike": 670.0,
+          "oi": 18266,
+          "vol": 2017,
+          "dist": -1.07
+        },
+        {
+          "strike": 685.0,
+          "oi": 2051,
+          "vol": 5033,
+          "dist": 1.14
+        },
+        {
+          "strike": 665.0,
+          "oi": 1576,
+          "vol": 56,
+          "dist": -1.81
+        },
+        {
+          "strike": 680.0,
+          "oi": 1251,
+          "vol": 1103,
+          "dist": 0.4
+        },
+        {
+          "strike": 700.0,
+          "oi": 949,
+          "vol": 921,
+          "dist": 3.36
+        }
+      ],
+      "topPuts": [
+        {
+          "strike": 660.0,
+          "oi": 5943,
+          "vol": 15222,
+          "dist": -2.55
+        },
+        {
+          "strike": 646.0,
+          "oi": 1479,
+          "vol": 112,
+          "dist": -4.62
+        },
+        {
+          "strike": 600.0,
+          "oi": 1473,
+          "vol": 45,
+          "dist": -11.41
+        },
+        {
+          "strike": 650.0,
+          "oi": 989,
+          "vol": 660,
+          "dist": -4.03
+        },
+        {
+          "strike": 638.0,
+          "oi": 846,
+          "vol": 113,
+          "dist": -5.8
         }
       ],
       "señal": "neutro",
       "desc": "Max Pain 660 — precio cerca, zona equilibrio"
-    },
-    "v3": {
-      "fecha": "2026-12-24",
-      "maxPain": 662.0,
-      "distPct": -2.36,
-      "topCalls": [
-        {
-          "strike": 685.0,
-          "oi": 13686,
-          "vol": 7984,
-          "dist": 1.03
-        },
-        {
-          "strike": 670.0,
-          "oi": 11706,
-          "vol": 1471,
-          "dist": -1.18
-        },
-        {
-          "strike": 681.0,
-          "oi": 7807,
-          "vol": 1888,
-          "dist": 0.44
-        },
-        {
-          "strike": 675.0,
-          "oi": 7389,
-          "vol": 5959,
-          "dist": -0.44
-        },
-        {
-          "strike": 661.0,
-          "oi": 7267,
-          "vol": 12,
-          "dist": -2.51
-        }
-      ],
-      "topPuts": [
-        {
-          "strike": 640.0,
-          "oi": 13510,
-          "vol": 3861,
-          "dist": -5.6
-        },
-        {
-          "strike": 635.0,
-          "oi": 10939,
-          "vol": 2267,
-          "dist": -6.34
-        },
-        {
-          "strike": 610.0,
-          "oi": 10790,
-          "vol": 377,
-          "dist": -10.03
-        },
-        {
-          "strike": 630.0,
-          "oi": 8709,
-          "vol": 1259,
-          "dist": -7.08
-        },
-        {
-          "strike": 655.0,
-          "oi": 8028,
-          "vol": 7210,
-          "dist": -3.39
-        }
-      ],
-      "señal": "neutro",
-      "desc": "Max Pain 662 — precio cerca, zona equilibrio"
     },
     "gex": {
       "estado": "positivo",
@@ -15883,21 +15887,21 @@
       "fuente": "csv_barchart_local"
     },
     "skew": {
-      "valor": 1.0,
+      "valor": 2.0,
       "put_iv": 0.25,
-      "call_iv": 0.25,
-      "senal": "normal",
-      "desc": "SKEW=1.0 - cobertura normal"
+      "call_iv": 0.125,
+      "senal": "cisne_negro",
+      "desc": "SKEW=2.0 - cobertura institucional extrema contra colapso"
     },
     "ratio_0dte": {
-      "valor": 0.386,
-      "vol_0dte": 707721,
-      "vol_total": 1831678,
-      "senal": "elevado",
-      "desc": "0DTE=38.6% - actividad intradiaria elevada"
+      "valor": 0.52,
+      "vol_0dte": 986021,
+      "vol_total": 1895744,
+      "senal": "extremo",
+      "desc": "0DTE=52.0% - delta hedging forzado al cierre, amplificacion movimientos"
     },
     "pcrOI": 0.94,
-    "pcrVol": 1.005,
+    "pcrVol": 0.875,
     "fuente": "Barchart QQQ CSV local",
     "error": null,
     "resistencia_1": 700.0,
@@ -15914,7 +15918,7 @@
     "desc": "PCR=0.87 — rango normal",
     "fuente": "cboe_txt_manual",
     "fecha": "16 July 2026",
-    "edad_dias": 159,
+    "edad_dias": 161,
     "fuente_verificacion": "https://www.cboe.com/data/volatility-and-put-call-ratio-data/",
     "percentil_historico": 42.3,
     "señal_percentil": "neutro",
@@ -15924,46 +15928,46 @@
     "pcr_qqq_texto": "PCR=0.94 - equilibrio normal calls/puts"
   },
   "comparativa_correcciones": {
-    "micro_3pct": 59,
+    "micro_3pct": 60,
     "tecnica_7pct": 44,
     "macro_15pct": 61,
-    "bajista_25pct": 46,
+    "bajista_25pct": 44,
     "cisne_negro_30pct": 52,
     "escenario_dominante": "macro_15pct",
     "recomendacion": "MONITOREAR SOPORTES",
     "confianza": 5,
-    "detalle": "Escenario dominante: Corrección macro/geopolítica (10-15%) (61% similitud). Contexto: VIX=17.0, RSI=56. Confianza del sistema: 5%. ⚠ Similitud con crisis sistémicas elevada — máxima precaución. ",
+    "detalle": "Escenario dominante: Corrección macro/geopolítica (10-15%) (61% similitud). Contexto: VIX=15.7, RSI=56. Confianza del sistema: 5%. ⚠ Similitud con crisis sistémicas elevada — máxima precaución. ",
     "fuente": "market_regime_matching_v4",
-    "ts_calculo": "2026-12-22T07:13:28.690506"
+    "ts_calculo": "2026-12-24T06:56:41.229754"
   },
   "amplitud_mercado": {
-    "ratio_cobre_oro": 0.00149,
-    "tendencia_cobre_oro": "down",
-    "señal_cobre_oro": "risk_off",
-    "zscore_qqq_sma200": -1.286,
+    "ratio_cobre_oro": 0.001495,
+    "tendencia_cobre_oro": "lateral",
+    "señal_cobre_oro": "neutro",
+    "zscore_qqq_sma200": -1.292,
     "señal_zscore": "normal",
     "sesgo_estacional": 2,
     "descripcion_estacional": "Rally navideno (+2): sesgo alcista historico diciembre",
-    "factor_exposicion_recomendado": 0.1715,
-    "kelly_bruto": 0.0608,
-    "vix_scalar": 1.1765,
-    "score_amplitud": -1.0,
+    "factor_exposicion_recomendado": 0.2083,
+    "kelly_bruto": 0.0849,
+    "vix_scalar": 1.2755,
+    "score_amplitud": 0.5,
     "fuente": "fase5_amplitud_v5",
     "error": null,
     "ndx100_breadth": {
-      "new_highs_52w": 3,
-      "new_lows_52w": 1,
+      "new_highs_52w": 5,
+      "new_lows_52w": 0,
       "total_componentes": 99,
-      "net_breadth_pct": 2.0,
+      "net_breadth_pct": 5.1,
       "senal": "neutro",
-      "desc": "Amplitud NDX100 neutra: 3 maximos vs 1 minimos",
+      "desc": "Amplitud NDX100 neutra: 5 maximos vs 0 minimos",
       "score": 0.0,
       "errores_descarga": 1,
       "fuente": "ndx100_yfinance_bulk",
       "fuente_tickers": "fallback",
-      "pct_sma50": 45.5,
-      "pct_sma20": 61.6,
-      "pct_sma200": 59.6,
+      "pct_sma50": 48.5,
+      "pct_sma20": 64.6,
+      "pct_sma200": 58.6,
       "historico_sma": [
         {
           "fecha": "2023-08-16",
@@ -20340,10 +20344,10 @@
           "pct_sobre_ma200": 67.0
         },
         {
-          "fecha": "2026-12-22",
-          "pct_sobre_ma20": 61.6,
-          "pct_sobre_ma50": 45.5,
-          "pct_sobre_ma200": 59.6
+          "fecha": "2026-12-24",
+          "pct_sobre_ma20": 64.6,
+          "pct_sobre_ma50": 48.5,
+          "pct_sobre_ma200": 58.6
         }
       ],
       "aviso_sma": "Equivalente propio a $NDXA20R/$NDXA50R de StockCharts, calculado con datos de yfinance (StockCharts prohíbe scraping en su robots.txt). Se integra con el histórico ya existente en amplitud_ndx100_simple.csv (2021-09-14 en adelante) — no lo sustituye.",
@@ -20352,16 +20356,16 @@
   },
   "knn_predictor": {
     "version": "1.0",
-    "generado": "2026-12-22T07:13:28.747273",
-    "fecha_referencia": "2026-12-21",
+    "generado": "2026-12-24T06:56:41.270649",
+    "fecha_referencia": "2026-12-23",
     "n_vecinos": 50,
-    "n_dias_historico": 3333,
+    "n_dias_historico": 3335,
     "ventana_historico": "2014-hoy",
     "fiable": true,
-    "mejor_similitud": 0.8564,
-    "escenario_tipo": "alcista_fuerte",
-    "escenario_desc": "50 análogos. 68% subió. Patrón alcista con sesgo fuerte.",
-    "interpretacion": "50 análogos históricos — NDX +1.4% medio a 5d (68% positivo, mediana +1.7%). Rango P10/P90: [-1.6%, +4.9%].",
+    "mejor_similitud": 0.8844,
+    "escenario_tipo": "consolidacion",
+    "escenario_desc": "50 análogos. 56% positivo. Consolidación con sesgo alcista.",
+    "interpretacion": "50 análogos históricos — NDX +0.6% medio a 5d (56% positivo, mediana +0.8%). Rango P10/P90: [-2.6%, +4.1%].",
     "features_activas": [
       "spread_vix_pct",
       "dist_sma200",
@@ -20379,7 +20383,7 @@
     "config": {
       "k_vecinos": 50,
       "horizonte_max_dias": 22,
-      "n_dias_base": 3333,
+      "n_dias_base": 3335,
       "similitud_minima_fiable": 0.75,
       "pesos": {
         "spread_vix_pct": 2.0,
@@ -20401,76 +20405,76 @@
     "retornos": {
       "2d": {
         "n": 50,
-        "media": 0.64,
-        "mediana": 0.48,
+        "media": 0.2,
+        "mediana": 0.17,
         "p10": -1.64,
-        "p25": -0.84,
-        "p75": 1.83,
-        "p90": 3.64,
-        "pct_positivo": 62.0,
-        "pct_negativo": 38.0,
-        "max": 4.48,
-        "min": -3.9
+        "p25": -0.69,
+        "p75": 1.04,
+        "p90": 1.78,
+        "pct_positivo": 58.0,
+        "pct_negativo": 40.0,
+        "max": 3.96,
+        "min": -2.63
       },
       "5d": {
         "n": 50,
-        "media": 1.36,
-        "mediana": 1.74,
-        "p10": -1.64,
-        "p25": -0.36,
-        "p75": 3.17,
-        "p90": 4.93,
-        "pct_positivo": 68.0,
-        "pct_negativo": 32.0,
-        "max": 6.77,
-        "min": -5.87
+        "media": 0.6,
+        "mediana": 0.77,
+        "p10": -2.63,
+        "p25": -1.61,
+        "p75": 2.33,
+        "p90": 4.08,
+        "pct_positivo": 56.0,
+        "pct_negativo": 44.0,
+        "max": 5.58,
+        "min": -5.1
       },
       "10d": {
         "n": 50,
-        "media": 2.13,
-        "mediana": 2.44,
-        "p10": -3.06,
-        "p25": -0.91,
-        "p75": 4.54,
-        "p90": 6.36,
-        "pct_positivo": 72.0,
-        "pct_negativo": 28.0,
-        "max": 9.91,
-        "min": -6.92
+        "media": 1.23,
+        "mediana": 1.03,
+        "p10": -2.33,
+        "p25": -0.83,
+        "p75": 3.49,
+        "p90": 5.27,
+        "pct_positivo": 68.0,
+        "pct_negativo": 32.0,
+        "max": 6.45,
+        "min": -5.02
       },
       "20d": {
         "n": 50,
-        "media": 2.57,
-        "mediana": 2.92,
-        "p10": -3.57,
-        "p25": -0.38,
-        "p75": 5.14,
-        "p90": 6.72,
-        "pct_positivo": 70.0,
-        "pct_negativo": 30.0,
-        "max": 15.75,
-        "min": -12.45
+        "media": 1.03,
+        "mediana": 0.69,
+        "p10": -3.69,
+        "p25": -1.17,
+        "p75": 3.84,
+        "p90": 4.78,
+        "pct_positivo": 68.0,
+        "pct_negativo": 32.0,
+        "max": 6.48,
+        "min": -7.52
       }
     },
     "distribucion": {
       "ruido": {
-        "porcentaje": 40.0,
-        "n": 20,
+        "porcentaje": 50.0,
+        "n": 25,
         "descripcion": "Sin caída (<3%)"
       },
       "leve": {
-        "porcentaje": 26.0,
-        "n": 13,
+        "porcentaje": 38.0,
+        "n": 19,
         "descripcion": "Leve (3-5%)"
       },
       "moderada": {
-        "porcentaje": 24.0,
-        "n": 12,
+        "porcentaje": 12.0,
+        "n": 6,
         "descripcion": "Moderada (5-10%)"
       },
       "fuerte": {
-        "porcentaje": 10.0,
-        "n": 5,
+        "porcentaje": 0.0,
+        "n": 0,
         "descripcion": "Fuerte (10-20%)"
       },
       "crash": {
@@ -20481,130 +20485,130 @@
     },
     "vecinos_top10": [
       {
-        "fecha": "2015-11-24",
-        "similitud": 0.8564,
-        "ret_2d": 1.58,
-        "ret_5d": 4.06,
-        "ret_10d": 6.24,
-        "ret_20d": 5.76,
-        "caida_max_20d": 5.76,
-        "categoria": "moderada"
+        "fecha": "2026-09-18",
+        "similitud": 0.8844,
+        "ret_2d": -1.55,
+        "ret_5d": 5.48,
+        "ret_10d": 5.0,
+        "ret_20d": 4.55,
+        "caida_max_20d": 4.55,
+        "categoria": "leve"
       },
       {
-        "fecha": "2016-07-04",
-        "similitud": 0.8561,
-        "ret_2d": 1.15,
-        "ret_5d": 1.42,
-        "ret_10d": 5.59,
-        "ret_20d": 6.4,
-        "caida_max_20d": 6.4,
-        "categoria": "moderada"
-      },
-      {
-        "fecha": "2026-04-09",
-        "similitud": 0.8557,
-        "ret_2d": -1.63,
-        "ret_5d": 2.42,
-        "ret_10d": 3.92,
-        "ret_20d": 0.03,
-        "caida_max_20d": 0.03,
+        "fecha": "2026-09-17",
+        "similitud": 0.8803,
+        "ret_2d": 0.44,
+        "ret_5d": 2.34,
+        "ret_10d": 5.0,
+        "ret_20d": 0.55,
+        "caida_max_20d": 0.55,
         "categoria": "ruido"
       },
       {
-        "fecha": "2016-07-05",
-        "similitud": 0.8546,
-        "ret_2d": -0.83,
-        "ret_5d": 0.04,
-        "ret_10d": 3.22,
-        "ret_20d": 4.88,
-        "caida_max_20d": 4.88,
-        "categoria": "leve"
-      },
-      {
-        "fecha": "2026-04-13",
-        "similitud": 0.8524,
-        "ret_2d": 3.21,
-        "ret_5d": 4.93,
-        "ret_10d": 5.99,
-        "ret_20d": 4.57,
-        "caida_max_20d": 4.57,
-        "categoria": "leve"
-      },
-      {
-        "fecha": "2026-08-03",
-        "similitud": 0.849,
-        "ret_2d": 2.94,
-        "ret_5d": 4.93,
-        "ret_10d": 9.91,
-        "ret_20d": 14.3,
-        "caida_max_20d": 14.3,
-        "categoria": "fuerte"
-      },
-      {
-        "fecha": "2026-11-12",
-        "similitud": 0.8455,
-        "ret_2d": 2.47,
-        "ret_5d": 3.29,
+        "fecha": "2026-09-19",
+        "similitud": 0.8763,
+        "ret_2d": 1.24,
+        "ret_5d": 3.04,
         "ret_10d": 4.54,
-        "ret_20d": 1.85,
-        "caida_max_20d": 1.85,
-        "categoria": "ruido"
-      },
-      {
-        "fecha": "2015-11-23",
-        "similitud": 0.8436,
-        "ret_2d": -1.74,
-        "ret_5d": 2.13,
-        "ret_10d": 5.54,
-        "ret_20d": 3.13,
-        "caida_max_20d": 3.13,
+        "ret_20d": 4.1,
+        "caida_max_20d": 4.1,
         "categoria": "leve"
       },
       {
-        "fecha": "2016-07-01",
-        "similitud": 0.8427,
-        "ret_2d": 4.48,
-        "ret_5d": 5.28,
-        "ret_10d": 4.53,
-        "ret_20d": 8.66,
-        "caida_max_20d": 8.66,
-        "categoria": "moderada"
+        "fecha": "2015-06-10",
+        "similitud": 0.8704,
+        "ret_2d": 0.13,
+        "ret_5d": -2.08,
+        "ret_10d": -0.33,
+        "ret_20d": 3.31,
+        "caida_max_20d": 3.31,
+        "categoria": "leve"
+      },
+      {
+        "fecha": "2015-06-11",
+        "similitud": 0.8701,
+        "ret_2d": -2.63,
+        "ret_5d": -3.03,
+        "ret_10d": -1.16,
+        "ret_20d": 3.85,
+        "caida_max_20d": 3.85,
+        "categoria": "leve"
+      },
+      {
+        "fecha": "2026-09-20",
+        "similitud": 0.8696,
+        "ret_2d": 3.96,
+        "ret_5d": 4.08,
+        "ret_10d": 6.45,
+        "ret_20d": 2.88,
+        "caida_max_20d": 2.88,
+        "categoria": "ruido"
       },
       {
         "fecha": "2015-04-13",
-        "similitud": 0.8402,
+        "similitud": 0.8694,
         "ret_2d": 0.69,
         "ret_5d": 0.41,
         "ret_10d": 0.15,
         "ret_20d": -0.21,
         "caida_max_20d": -0.21,
         "categoria": "ruido"
+      },
+      {
+        "fecha": "2026-09-04",
+        "similitud": 0.8678,
+        "ret_2d": 1.87,
+        "ret_5d": 4.1,
+        "ret_10d": 6.39,
+        "ret_20d": 3.99,
+        "caida_max_20d": 3.99,
+        "categoria": "leve"
+      },
+      {
+        "fecha": "2026-09-05",
+        "similitud": 0.8662,
+        "ret_2d": 0.63,
+        "ret_5d": 2.31,
+        "ret_10d": 4.35,
+        "ret_20d": 1.27,
+        "caida_max_20d": 1.27,
+        "categoria": "ruido"
+      },
+      {
+        "fecha": "2025-02-06",
+        "similitud": 0.8641,
+        "ret_2d": 0.06,
+        "ret_5d": 1.39,
+        "ret_10d": -0.23,
+        "ret_20d": 1.77,
+        "caida_max_20d": 1.77,
+        "categoria": "ruido"
       }
     ]
   },
   "cta_levels": {
-    "don20_high": 677.9,
-    "don20_low": 608.45,
-    "don50_high": 759.66,
+    "don20_high": 677.99,
+    "don20_low": 626.53,
+    "don50_high": 751.27,
     "don50_low": 608.45,
-    "precio_qqq": 677.99,
-    "dist_don20_high_pct": -0.01,
-    "dist_don20_low_pct": -10.26,
-    "dist_don50_high_pct": 12.05,
-    "dist_don50_low_pct": -10.26,
+    "precio_qqq": 677.26,
+    "dist_don20_high_pct": 0.11,
+    "dist_don20_low_pct": -7.49,
+    "dist_don50_high_pct": 10.93,
+    "dist_don50_low_pct": -10.16,
     "senal_cta": "cerca_ruptura_alcista",
-    "desc": "QQQ a 0.01% del gatillo CTA alcista D20",
+    "desc": "QQQ a 0.11% del gatillo CTA alcista D20",
     "error": null
   },
   "sec_insiders": {
     "compras_90d": 0,
     "ventas_90d": 273,
     "shares_compradas": 0,
-    "shares_vendidas": 2258304,
+    "shares_vendidas": 2254286,
     "ratio": 0.0,
     "empresas_ok": 8,
     "senal": "bajista",
-    "desc": "Insiders Big Tech vendiendo — 273 ventas vs 0 compras (90d) · 2,258,304 acc vendidas",
+    "desc": "Insiders Big Tech vendiendo — 273 ventas vs 0 compras (90d) · 2,254,286 acc vendidas",
     "fuente": "sec_edgar_form4_api",
     "nota": "Datos con retraso de hasta 2 dias habiles (normativa SEC). Solo transacciones P (compra) y S (venta) en mercado abierto.",
     "detalle": [
@@ -20614,7 +20618,7 @@
         "compras": 0,
         "ventas": 38,
         "sh_compras": 0,
-        "sh_ventas": 497522
+        "sh_ventas": 497603
       },
       {
         "ticker": "MSFT",
@@ -20626,11 +20630,11 @@
       },
       {
         "ticker": "NVDA",
-        "forms": 17,
+        "forms": 16,
         "compras": 0,
-        "ventas": 22,
+        "ventas": 19,
         "sh_compras": 0,
-        "sh_ventas": 98813
+        "sh_ventas": 68353
       },
       {
         "ticker": "AMZN",
@@ -20642,11 +20646,11 @@
       },
       {
         "ticker": "META",
-        "forms": 33,
+        "forms": 32,
         "compras": 0,
-        "ventas": 96,
+        "ventas": 94,
         "sh_compras": 0,
-        "sh_ventas": 129576
+        "sh_ventas": 89467
       },
       {
         "ticker": "GOOGL",
@@ -20666,11 +20670,11 @@
       },
       {
         "ticker": "AVGO",
-        "forms": 5,
+        "forms": 9,
         "compras": 0,
-        "ventas": 49,
+        "ventas": 54,
         "sh_compras": 0,
-        "sh_ventas": 1403996
+        "sh_ventas": 1470466
       }
     ],
     "error": null
@@ -22384,9 +22388,9 @@
         "precio_ndx": 29025.7695
       },
       {
-        "fecha": "2026-12-22",
+        "fecha": "2026-12-24",
         "valor": -1.6,
-        "precio_ndx": 27897.9199
+        "precio_ndx": 27865.0391
       }
     ]
   },
@@ -22482,7 +22486,7 @@
   "proximas_fases": "Fase9=HMM_clustering_regimenes+SEC_13F_completo",
   "maxpain": {
     "valor": 660.0,
-    "precio": 677.99,
+    "precio": 677.26,
     "distPct": -5.1,
     "expiracion": "Fri Jan 15 2027",
     "señal": "distribucion",
